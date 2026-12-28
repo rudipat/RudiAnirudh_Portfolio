@@ -8,12 +8,13 @@
     "tagline": "Mechanical engineering junior at the University of Kansas. I design, build and automate things, from PLC-integrated safety systems on a production line to a Pixhawk delivery drone. Robotics is where I'm headed next.",
     "location": "Lawrence, KS",
     "email": "rudianirudh@gmail.com",
-    "phone": "",
+    "phone": "(913) 808-9493",
     "photo": "",
     "resume": {
       "label": "",
       "url": ""
-    }
+    },
+    "status": "Open to Summer 2027 internships in robotics, automation and mechanical design"
   },
   "links": [
     {
@@ -31,6 +32,159 @@
       "type": "text",
       "title": "About Me",
       "body": "[Hook: one sentence on who you are and what you like to build.]\n\n[Right now: KU mechanical engineering junior, your Amcor internship, and the one result you are proudest of.]\n\n[Why robotics: the project or moment that got you hooked, and what part of it you enjoy most (mechanical design, controls, programming).]\n\n[What you are looking for: Summer 2027 internships, undergraduate research at KU, and the kinds of teams you want to work on.]\n\n[Outside engineering: one or two personal things, like lifting, golf, running, hiking or crochet.]"
+    },
+    {
+      "id": "currently",
+      "type": "cards",
+      "layout": "grid",
+      "title": "Currently",
+      "items": [
+        {
+          "title": "Building",
+          "subtitle": "Delivery drone",
+          "date": "",
+          "highlight": "",
+          "description": "Tuning takeoff stability on my Pixhawk delivery drone.",
+          "images": [],
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Learning",
+          "subtitle": "ROS 2 · MATLAB & Simulink · SolidWorks",
+          "date": "",
+          "highlight": "",
+          "description": "Working through ROS 2 Jazzy, the MATLAB and Simulink Onramps, and CSWA prep.",
+          "images": [],
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Looking for",
+          "subtitle": "Summer 2027 · KU research",
+          "date": "",
+          "highlight": "",
+          "description": "Summer 2027 internships in robotics, automation or mechanical design, and undergraduate research at KU.",
+          "images": [],
+          "links": [],
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "glance",
+      "type": "stats",
+      "title": "At a Glance",
+      "items": [
+        {
+          "title": "30%",
+          "subtitle": "less operator cleanup time from my cup lid recovery system",
+          "date": "",
+          "highlight": "",
+          "description": "",
+          "images": [],
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "50%",
+          "subtitle": "faster filter changes from my remote filter box",
+          "date": "",
+          "highlight": "",
+          "description": "",
+          "images": [],
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "4",
+          "subtitle": "case-packer machines fitted with radar safety sensors I integrated",
+          "date": "",
+          "highlight": "",
+          "description": "",
+          "images": [],
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "52 cards",
+          "subtitle": "dealt in 15 seconds by my Arduino card dispenser",
+          "date": "",
+          "highlight": "",
+          "description": "",
+          "images": [],
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "3.71",
+          "subtitle": "GPA in mechanical engineering at KU",
+          "date": "",
+          "highlight": "",
+          "description": "",
+          "images": [],
+          "links": [],
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "type": "cards",
+      "layout": "list",
+      "title": "Featured Projects",
+      "items": [
+        {
+          "title": "Case-Packer Radar Safety System",
+          "subtitle": "Amcor · Rockwell Studio 5000 · radar sensors · PLC integration",
+          "date": "2025 – 2026",
+          "highlight": "4 machines safeguarded",
+          "description": "Outcome: Radar safety sensors now guard 4 case-packer machines, tied into the machine controls through PLC logic I wrote.\nProblem: Three near-miss incidents on the case packers called for better safeguarding.\nMy role: I led the project, from specifying the sensors to programming, vendor coordination and training.\nWhat I did: Specified the radar sensors, programmed Rockwell Studio 5000 logic to integrate them with the case-packer controls, coordinated vendors, and ran 3 training sessions for operators and maintenance leadership on operation, troubleshooting and diagnostics.",
+          "images": [],
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Delivery Drone",
+          "subtitle": "Personal project · Pixhawk 2.4.8 · Mission Planner · PS4 controller",
+          "date": "May 2025 – Present",
+          "highlight": "Built on a $400 budget",
+          "description": "Outcome: A drone I built from frame to flight controller on a $400 budget.\nWhat I did: Assembled the frame, wired the motors, ESCs, battery and Pixhawk, configured the flight controller in Mission Planner, and integrated a PS4 controller as the joystick. I also wrote the BOM, tracked costs and set the timeline.\nWhat went wrong: The Pixhawk first wouldn't connect, then wouldn't arm. I fixed the connection with new drivers and cables, and fixed arming by recalibrating the joystick axes and tuning deadzones.\nNext: Getting it to balance on takeoff.",
+          "images": [],
+          "links": [
+            {
+              "label": "Build documentation",
+              "url": "https://docs.google.com/document/d/1jXXiNsPvcKCh0IQ-32fBS_igg_Yfi57MtOT7Yq_fZOI/edit?usp=sharing"
+            }
+          ],
+          "files": []
+        },
+        {
+          "title": "Automated Cup Lid Recovery System",
+          "subtitle": "Amcor · 7.5 HP centrifugal blower · custom ducting",
+          "date": "2025 – 2026",
+          "highlight": "−30% cleanup time",
+          "description": "Outcome: Cut operator cleanup time 30% in before/after timing. The system runs in daily production on Line 6.\nWhat I did: Designed and commissioned a blower-driven system that recovers stray cup lids automatically, built around a 7.5 HP centrifugal blower and custom ducting.",
+          "images": [],
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Arduino Playing Card Dispenser",
+          "subtitle": "Team build · Arduino · C++ · KU School of Engineering",
+          "date": "Sep 2024 – Nov 2024",
+          "highlight": "52 cards in 15 s",
+          "description": "Outcome: Deals a full 52-card deck in 15 seconds.\nContext: Built to 4-H robotics competition rules from an Arduino kit, cardboard and household materials.\nDocumentation: Published a full step-by-step build guide on Instructables.",
+          "images": [],
+          "links": [
+            {
+              "label": "Instructables build guide",
+              "url": ""
+            }
+          ],
+          "files": []
+        }
+      ]
     },
     {
       "id": "experience",
@@ -59,45 +213,38 @@
       ]
     },
     {
-      "id": "projects",
+      "id": "more-projects",
       "type": "cards",
       "layout": "grid",
-      "title": "Projects",
+      "title": "More Projects",
       "items": [
         {
-          "title": "Delivery Drone",
-          "subtitle": "Pixhawk 2.4.8 · Mission Planner · PS4 controller",
-          "date": "May 2025 – Present",
-          "description": "Built a drone from frame to flight controller: assembled the frame and wired the motors, ESCs, battery and Pixhawk. Configured the Pixhawk in Mission Planner and fixed connection issues with new drivers and cables. Integrated a PS4 controller as a joystick and resolved arming failures by recalibrating axes and tuning deadzones. Wrote the BOM, tracked costs against a $400 budget and set a timeline with goals. Currently tuning takeoff stability.",
-          "image": "",
-          "links": [
-            {
-              "label": "Build documentation",
-              "url": "https://docs.google.com/document/d/1jXXiNsPvcKCh0IQ-32fBS_igg_Yfi57MtOT7Yq_fZOI/edit?usp=sharing"
-            }
-          ],
+          "title": "Remote Filter Box Relocation",
+          "subtitle": "Amcor · CNC aluminum mount · filter housing · pressure gauge",
+          "date": "2025 – 2026",
+          "highlight": "−50% filter change time",
+          "description": "Outcome: Filters for 6 edge cooler fans on 2 rotary lines can now be changed without taking the machine apart, cutting replacement time 50% in before/after timing.\nWhat I did: Designed the remote filter box, including a CNC-machined aluminum mount, filter housing and pressure gauge.",
+          "images": [],
+          "links": [],
           "files": []
         },
         {
-          "title": "Arduino Playing Card Dispenser",
-          "subtitle": "Arduino · C++ · team build, KU School of Engineering",
-          "date": "Sep 2024 – Nov 2024",
-          "description": "Designed and built an automated card dispenser that deals a full 52-card deck in 15 seconds, built from an Arduino kit, cardboard and household materials to 4-H robotics competition rules. Published the full build guide on Instructables.",
-          "image": "",
-          "links": [
-            {
-              "label": "Instructables build guide",
-              "url": ""
-            }
-          ],
+          "title": "3D-Printed Production Tooling",
+          "subtitle": "Amcor · Bambu Lab X1C",
+          "date": "2025 – 2026",
+          "highlight": "",
+          "description": "Outcome: Two tools in use on the production floor.\nWhat I did: Designed and printed a cup-stack measurement jig and a conveyor rail extension that prevents lid jams.",
+          "images": [],
+          "links": [],
           "files": []
         },
         {
           "title": "Hair Dryer Reverse Engineering",
-          "subtitle": "SolidWorks · 3D printing · airflow testing · team of 4",
+          "subtitle": "Team of 4 · SolidWorks · 3D printing · airflow testing",
           "date": "Jan 2025 – Mar 2025",
-          "description": "Disassembled a Revlon hair dryer, documented each significant part's dimensions, material and function, then reassembled it. Built a full SolidWorks assembly with part drawings and material specifications. Designed a 3D-printed airflow attachment that increased paper deflection angle 10% versus the stock nozzle in a comparative airflow test.",
-          "image": "",
+          "highlight": "+10% airflow deflection",
+          "description": "Outcome: A 3D-printed airflow attachment that increased paper deflection angle 10% versus the stock nozzle.\nWhat we did: Took apart a Revlon hair dryer, documented each significant part's dimensions, material and function, and rebuilt it as a full SolidWorks assembly with part drawings and material specs.",
+          "images": [],
           "links": [
             {
               "label": "Team documentation and drawings",
@@ -107,29 +254,12 @@
           "files": []
         },
         {
-          "title": "Case-Packer Radar Safety System",
-          "subtitle": "Rockwell Studio 5000 · radar sensors · PLC integration",
-          "date": "Amcor",
-          "description": "Responded to 3 near-miss incidents by specifying radar sensors for 4 case-packer machines and writing the PLC logic that ties them into the machine controls. Coordinated vendors and trained operators and maintenance leadership on operation and diagnostics.",
-          "image": "",
-          "links": [],
-          "files": []
-        },
-        {
-          "title": "Automated Cup Lid Recovery System",
-          "subtitle": "7.5 HP centrifugal blower · custom ducting",
-          "date": "Amcor",
-          "description": "Designed and commissioned a blower-driven system that recovers stray cup lids automatically, cutting operator cleanup time 30% in before/after timing. In daily production on Line 6.",
-          "image": "",
-          "links": [],
-          "files": []
-        },
-        {
-          "title": "Remote Filter Box Relocation",
-          "subtitle": "CNC aluminum mount · filter housing · pressure gauge",
-          "date": "Amcor",
-          "description": "Relocated the filters for 6 edge cooler fans on 2 rotary lines to a remote box, so filters can be changed without disassembling the machine. Cut filter replacement time 50% in before/after timing.",
-          "image": "",
+          "title": "Carbon Fiber Wheels",
+          "subtitle": "Jayhawk Motorsport Club · composite layup",
+          "date": "Aug 2024 – May 2025",
+          "highlight": "10 wheels",
+          "description": "Outcome: Laid up carbon fiber (3k, 6k and unidirectional) for 10 wheels on a Formula-style race car.\nWhat I did: Vacuum-bagged and oven-cured each layup under senior team mentorship.",
+          "images": [],
           "links": [],
           "files": []
         }
@@ -145,8 +275,9 @@
           "title": "B.S. Mechanical Engineering",
           "subtitle": "University of Kansas, Lawrence, KS",
           "date": "Expected May 2028",
-          "description": "GPA: 3.71 / 4.0\nHonor Roll, Spring 2026",
-          "image": "",
+          "highlight": "",
+          "description": "GPA: 3.71 / 4.0\nHonors: Honor Roll, Spring 2026",
+          "images": [],
           "links": [],
           "files": []
         },
@@ -154,52 +285,9 @@
           "title": "High School Diploma",
           "subtitle": "Blue Valley Northwest High School, Overland Park, KS",
           "date": "Graduated May 2024",
-          "description": "",
-          "image": "",
-          "links": [],
-          "files": []
-        }
-      ]
-    },
-    {
-      "id": "involvement",
-      "type": "cards",
-      "layout": "list",
-      "title": "Leadership & Activities",
-      "items": [
-        {
-          "title": "Engineering Fundamentals Grader",
-          "subtitle": "ME 101, KU School of Engineering",
-          "date": "",
-          "description": "",
-          "image": "",
-          "links": [],
-          "files": []
-        },
-        {
-          "title": "Member",
-          "subtitle": "American Society of Mechanical Engineers (ASME), KU",
-          "date": "",
-          "description": "",
-          "image": "",
-          "links": [],
-          "files": []
-        },
-        {
-          "title": "Member",
-          "subtitle": "Engineers Without Borders, KU",
-          "date": "",
-          "description": "",
-          "image": "",
-          "links": [],
-          "files": []
-        },
-        {
-          "title": "Mentee",
-          "subtitle": "Jayhawk Motorsport Club Mentorship Program",
-          "date": "",
-          "description": "",
-          "image": "",
+          "highlight": "",
+          "description": "Athletics: Varsity Wrestling",
+          "images": [],
           "links": [],
           "files": []
         }
@@ -259,28 +347,6 @@
       ]
     },
     {
-      "id": "coursework",
-      "type": "tags",
-      "title": "Relevant Coursework",
-      "tags": [
-        "Thermodynamics",
-        "Fluid Mechanics",
-        "Dynamics",
-        "Dynamics Simulations",
-        "Mechanics of Materials",
-        "Science of Materials",
-        "Engineering Materials Lab",
-        "Statics",
-        "Numerical Analysis",
-        "Digital Computational Methods",
-        "Computer Graphics",
-        "Differential Equations",
-        "Calculus III",
-        "Statistics",
-        "Physics I & II"
-      ]
-    },
-    {
       "id": "certifications",
       "type": "cards",
       "layout": "list",
@@ -332,6 +398,99 @@
           "files": []
         }
       ]
+    },
+    {
+      "id": "coursework",
+      "type": "tags",
+      "title": "Relevant Coursework",
+      "tags": [
+        "Thermodynamics",
+        "Fluid Mechanics",
+        "Dynamics",
+        "Dynamics Simulations",
+        "Mechanics of Materials",
+        "Science of Materials",
+        "Engineering Materials Lab",
+        "Statics",
+        "Numerical Analysis",
+        "Digital Computational Methods",
+        "Computer Graphics",
+        "Differential Equations",
+        "Calculus III",
+        "Statistics",
+        "Physics I & II"
+      ]
+    },
+    {
+      "id": "involvement",
+      "type": "cards",
+      "layout": "list",
+      "title": "Leadership & Activities",
+      "items": [
+        {
+          "title": "Engineering Fundamentals Grader",
+          "subtitle": "ME 101, KU School of Engineering",
+          "date": "",
+          "description": "",
+          "image": "",
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Member",
+          "subtitle": "American Society of Mechanical Engineers (ASME), KU",
+          "date": "",
+          "description": "",
+          "image": "",
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Member",
+          "subtitle": "Engineers Without Borders, KU",
+          "date": "",
+          "description": "",
+          "image": "",
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Mentee",
+          "subtitle": "Jayhawk Motorsport Club Mentorship Program",
+          "date": "",
+          "description": "",
+          "image": "",
+          "links": [],
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "recommendations",
+      "type": "cards",
+      "layout": "grid",
+      "title": "Recommendations",
+      "items": []
+    },
+    {
+      "id": "beyond",
+      "type": "tags",
+      "title": "Beyond Engineering",
+      "tags": [
+        "Varsity wrestling (Blue Valley Northwest)",
+        "Strength training",
+        "Running",
+        "Golf",
+        "Hiking",
+        "Crochet"
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "title": "Contact",
+      "endpoint": "",
+      "body": "Recruiting for robotics, automation or mechanical design? Working on research at KU? I'd love to hear from you. Email is the fastest way to reach me."
     }
   ]
 }

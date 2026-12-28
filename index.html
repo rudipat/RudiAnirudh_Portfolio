@@ -3,8 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portfolio</title>
-<meta name="description" content="Personal portfolio">
+<title>Anirudh Aatipamula | Mechanical Engineering & Robotics</title>
+<meta name="description" content="Portfolio of Anirudh (Rudi) Aatipamula, mechanical engineering student at the University of Kansas focused on robotics, automation and mechanical design.">
+<meta name="author" content="Anirudh Aatipamula">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Anirudh Aatipamula | Mechanical Engineering & Robotics">
+<meta property="og:description" content="Mechanical engineering student at KU building robots, automation and production tooling.">
+<meta property="og:url" content="https://rudipat.github.io/rudianirudh/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='10' y='14' width='44' height='34' rx='10' fill='%231f4e9c'/%3E%3Crect x='16' y='20' width='32' height='20' rx='6' fill='%23fff'/%3E%3Ccircle cx='25' cy='30' r='4' fill='%231f4e9c'/%3E%3Ccircle cx='39' cy='30' r='4' fill='%231f4e9c'/%3E%3Cline x1='32' y1='4' x2='32' y2='14' stroke='%231f4e9c' stroke-width='3'/%3E%3Ccircle cx='32' cy='5' r='4' fill='%233cc4a8'/%3E%3C/svg%3E">
 <style>
 :root,[data-theme="classic"]{
   --bg:#f7f8fa;--surface:#ffffff;--text:#1b2230;--muted:#5b6575;--accent:#1f4e9c;--accent-contrast:#ffffff;
@@ -162,11 +169,79 @@ body.editing{padding-bottom:76px}
 .card{transition:transform .2s ease,box-shadow .2s ease}
 body:not(.editing) .card:hover{transform:translateY(-3px);box-shadow:var(--shadow),0 10px 28px rgba(0,0,0,.08)}
 @media (prefers-reduced-motion:reduce){
-  .circuit .pulse,.hero-art .led,.bot .eye,.bot .tip{animation:none}
+  .circuit .pulse,.hero-art .led,.bot .eye,.bot .tip,.status .dot,.drone .prop{animation:none}
   .bot{transition:none}
   .reveal{opacity:1;transform:none;transition:none}
 }
 @media (max-width:900px){ .hero-art{display:none} }
+
+/* status, highlights, rich descriptions */
+.status{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;color:var(--text);background:var(--surface);border:1px solid var(--border);padding:5px 12px 5px 10px;border-radius:999px;margin-bottom:14px}
+.status .dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:ping 2s infinite;flex:none}
+@keyframes ping{70%{box-shadow:0 0 0 8px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.hl{display:inline-block;margin:8px 0 2px;font-size:.8rem;font-weight:600;color:var(--accent-contrast);background:var(--accent);padding:3px 10px;border-radius:999px}
+.editing .hl{background:transparent;color:var(--accent);border:1px dashed var(--accent)}
+.desc .ln{display:block}
+.desc .ln+.ln{margin-top:6px}
+.desc strong{color:var(--accent);font-weight:600}
+
+/* galleries */
+.cover-wrap{position:relative;display:block;flex:none;cursor:zoom-in;border:0;padding:0;background:none}
+.cards.list .cover-wrap{width:240px}
+.cards.list .cover-wrap .card-img{width:100%;height:100%}
+.count{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.65);color:#fff;font-size:.75rem;padding:2px 8px;border-radius:999px}
+.thumbs{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.thumbs button{border:1px solid var(--border);padding:0;border-radius:6px;overflow:hidden;cursor:zoom-in;background:var(--chip);width:58px;height:44px}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.gal-edit{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.gal-edit .g{width:110px;font-size:.75rem}
+.gal-edit .g img{width:110px;height:76px;object-fit:cover;border-radius:6px;display:block;border:1px solid var(--border)}
+.gal-edit .g .ctl{margin-top:3px}
+.gal-edit .g .ctl button{padding:1px 6px}
+.lightbox{position:fixed;inset:0;z-index:120;background:rgba(5,8,12,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px}
+.lightbox img{max-width:min(1100px,92vw);max-height:78vh;object-fit:contain;border-radius:6px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.lightbox .cap{color:#e5e7eb;margin-top:12px;font-size:.92rem;text-align:center;max-width:800px}
+.lightbox button{position:absolute;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;font-size:1.4rem;width:44px;height:44px;border-radius:50%;cursor:pointer}
+.lightbox .lb-x{top:18px;right:18px}
+.lightbox .lb-p{left:18px;top:50%}
+.lightbox .lb-n{right:18px;top:50%}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);position:relative}
+.stat .val{font:700 2.1rem/1.1 var(--font-head);color:var(--accent);display:block}
+.stat .lab{color:var(--muted);font-size:.9rem;display:block;margin-top:4px}
+.stat .ctl{margin-top:10px}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.contact-list{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-direction:column;gap:10px}
+.contact-list li{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.contact-list .k{width:74px;color:var(--muted);font-size:.85rem}
+.contact-list a{color:var(--text);font-weight:500}
+.copy{font:inherit;font-size:.75rem;border:1px solid var(--border);background:var(--surface);color:var(--muted);border-radius:6px;padding:2px 8px;cursor:pointer}
+.cform{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px}
+.cform label{font-size:.85rem;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+.cform input,.cform textarea{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:9px 11px}
+.cform textarea{min-height:120px;resize:vertical}
+.cform input:focus,.cform textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.cform .note{font-size:.8rem;color:var(--muted);margin:0}
+.cform .ok{color:#16a34a}.cform .bad{color:#dc2626}
+@media (max-width:720px){ .contact-grid{grid-template-columns:1fr} .cards.list .cover-wrap{width:100%} }
+
+/* scroll drone */
+.drone{position:fixed;left:18px;top:0;width:84px;z-index:15;pointer-events:none;will-change:transform}
+.drone svg{width:84px;overflow:visible;display:block}
+.drone .prop{transform-box:fill-box;transform-origin:center;animation:spin .12s linear infinite}
+@keyframes spin{50%{transform:scaleX(.15)}}
+.drone .tag{position:absolute;left:0;top:118px;white-space:nowrap;font-size:.75rem;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:3px 8px;opacity:0;transform:translateY(-4px);transition:opacity .3s,transform .3s}
+.drone.delivered .tag{opacity:1;transform:none}
+@media (max-width:1199px){ .drone{display:none} }
+
+/* owner link + photo placeholder */
+.owner-link{color:var(--muted);opacity:.55;font-size:.75rem;margin-left:10px;text-decoration:none}
+.owner-link:hover{opacity:1}
+.photo.ph-img{width:156px;height:156px;font-weight:600;line-height:1.3;padding:16px}
 
 @media (max-width:720px){
   .hero{padding:44px 0 24px}
@@ -178,7 +253,7 @@ body:not(.editing) .card:hover{transform:translateY(-3px);box-shadow:var(--shado
   .nav-links{display:none}
 }
 @media print{
-  .nav,.toolbar,.themes,.bot,.hero-art,.circuit{display:none!important}
+  .nav,.toolbar,.themes,.bot,.hero-art,.circuit,.drone,.cform,.owner-link{display:none!important}
   .reveal{opacity:1!important;transform:none!important}
   body{background:#fff;padding:0}
   .card{box-shadow:none;break-inside:avoid}
@@ -199,6 +274,10 @@ body:not(.editing) .card:hover{transform:translateY(-3px);box-shadow:var(--shado
     { id: 'warm',     name: 'Warm',     sw: ['#f6f1e9', '#b4532a'] }
   ];
   var PRESETS = {
+    'Showcase': [
+      ['At a Glance', 'stats'], ['Featured Projects', 'cards', 'list'], ['Currently', 'cards', 'grid'],
+      ['Recommendations', 'cards', 'grid'], ['Beyond Engineering', 'tags'], ['Contact', 'contact']
+    ],
     'Students': [
       ['About', 'text'], ['Education', 'cards', 'list'], ['Experience', 'cards', 'list'],
       ['Projects', 'cards', 'grid'], ['Research & Publications', 'cards', 'list'], ['Skills', 'tags'],
@@ -311,11 +390,11 @@ body:not(.editing) .card:hover{transform:translateY(-3px);box-shadow:var(--shado
   function encPath(p) { return p.split('/').map(encodeURIComponent).join('/'); }
   function enqueue(fn) { var p = queue.then(fn); queue = p.catch(function () {}); return p; }
 
-  function pickFile(accept) {
+  function pickFile(accept, multiple) {
     return new Promise(function (res) {
-      var i = el('input', { type: 'file', accept: accept, style: 'display:none' });
+      var i = el('input', { type: 'file', accept: accept, style: 'display:none', multiple: multiple ? true : null });
       var done = function (f) { res(f); i.remove(); };
-      i.addEventListener('change', function () { done(i.files[0] || null); });
+      i.addEventListener('change', function () { done(multiple ? Array.prototype.slice.call(i.files) : (i.files[0] || null)); });
       i.addEventListener('cancel', function () { done(null); });
       document.body.append(i);
       i.click();
@@ -336,6 +415,7 @@ body:not(.editing) .card:hover{transform:translateY(-3px);box-shadow:var(--shado
       theme: THEMES.some(function (t) { return t.id === s.theme; }) ? s.theme : 'classic',
       fun: s.fun !== false,
       profile: {
+        status: str(p.status),
         name: str(p.name), title: str(p.title), tagline: str(p.tagline), location: str(p.location),
         email: str(p.email), phone: str(p.phone), photo: str(p.photo), resume: { label: str(r.label), url: str(r.url) }
       },
@@ -343,15 +423,20 @@ body:not(.editing) .card:hover{transform:translateY(-3px);box-shadow:var(--shado
       sections: objs(s.sections).map(function (x) {
         return {
           id: /^[A-Za-z][\w\-]*$/.test(x.id || '') ? x.id : 's-' + uid(),
-          type: ['text', 'cards', 'tags'].indexOf(x.type) >= 0 ? x.type : 'text',
+          type: ['text', 'cards', 'tags', 'stats', 'contact'].indexOf(x.type) >= 0 ? x.type : 'text',
           title: str(x.title),
           layout: x.layout === 'grid' ? 'grid' : 'list',
           body: str(x.body),
+          endpoint: str(x.endpoint),
           tags: Array.isArray(x.tags) ? x.tags.filter(function (t) { return typeof t === 'string' && t.trim(); }) : [],
           items: objs(x.items).map(function (i) {
+            var imgs = objs(i.images).map(function (g) { return { url: str(g.url), caption: str(g.caption) }; })
+              .filter(function (g) { return g.url; });
+            if (str(i.image) && !imgs.some(function (g) { return g.url === i.image; })) imgs.unshift({ url: i.image, caption: '' });
             return {
               id: str(i.id) || uid(), title: str(i.title), subtitle: str(i.subtitle), date: str(i.date),
-              description: str(i.description), image: str(i.image), links: links(i.links), files: files(i.files)
+              highlight: str(i.highlight), description: str(i.description), images: imgs,
+              links: links(i.links), files: files(i.files)
             };
           })
         };
@@ -361,8 +446,9 @@ body:not(.editing) .card:hover{transform:translateY(-3px);box-shadow:var(--shado
     out.sections.forEach(function (x) { while (seen[x.id]) x.id = 's-' + uid(); seen[x.id] = 1; });
     return out;
   }
-  function newItem() { return { id: uid(), title: '', subtitle: '', date: '', description: '', image: '', links: [], files: [] }; }
+  function newItem() { return { id: uid(), title: '', subtitle: '', date: '', highlight: '', description: '', images: [], links: [], files: [] }; }
   function hasContent(s) {
+    if (s.type === 'contact') return true;
     if (s.type === 'text') return !!s.body.trim();
     if (s.type === 'tags') return s.tags.length > 0;
     return s.items.length > 0;
@@ -425,7 +511,8 @@ body:not(.editing) .card:hover{transform:translateY(-3px);box-shadow:var(--shado
     append(app, [
       navEl(),
       el('main', {}, heroEl(), state.sections.map(sectionEl)),
-      el('footer', {}, el('div', { class: 'wrap', text: '\u00a9 ' + new Date().getFullYear() + ' ' + (p.name || '') })),
+      el('footer', {}, el('div', { class: 'wrap' }, '\u00a9 ' + new Date().getFullYear() + ' ' + (p.name || ''),
+        !isEdit ? el('a', { class: 'owner-link', href: '?edit', text: 'Owner edit', onclick: function (e) { e.preventDefault(); openLogin(); } }) : null)),
       isEdit ? toolbarEl() : null
     ]);
     window.scrollTo(sx, sy);
@@ -434,6 +521,9 @@ body:not(.editing) .card:hover{transform:translateY(-3px);box-shadow:var(--shado
 
   function navEl() {
     var secs = state.sections.filter(function (s) { return s.title && (isEdit || hasContent(s)); });
+    var NAV = ['about', 'projects', 'experience', 'education', 'skills', 'certifications', 'contact'];
+    var pri = secs.filter(function (s) { return NAV.indexOf(s.id) >= 0; });
+    secs = pri.length >= 4 ? pri : secs.slice(0, 7);
     return el('header', { class: 'nav' }, el('div', { class: 'wrap nav-in' },
       el('a', { href: '#top', class: 'brand', text: state.profile.name || 'Portfolio' }),
       el('nav', { class: 'nav-links', 'aria-label': 'Sections' },
@@ -460,7 +550,7 @@ body:not(.editing) .card:hover{transform:translateY(-3px);box-shadow:var(--shado
     var p = state.profile, photo = null;
     var up = function () { uploadInto(p, 'photo', 'images', 'image/*'); };
     if (p.photo) photo = el('img', { class: 'photo', src: media(p.photo), alt: p.name || 'Profile photo' });
-    else if (isEdit) photo = el('div', { class: 'photo ph-img', role: 'button', tabindex: '0', text: '+ Photo', onclick: up, onkeydown: enterClick });
+    else if (isEdit) photo = el('div', { class: 'photo ph-img', role: 'button', tabindex: '0', text: '+ Add profile photo', title: 'Upload a square headshot (JPG or PNG)', onclick: up, onkeydown: enterClick });
     var photoWrap = photo ? el('div', { class: 'photo-wrap' }, photo,
       isEdit && p.photo ? el('div', { class: 'ctl' }, btn('Change', up), btn('Remove', function () { p.photo = ''; markDirty(); render(); }, 'Remove photo', 'danger')) : null) : null;
 
@@ -474,21 +564,27 @@ body:not(.editing) .card:hover{transform:translateY(-3px);box-shadow:var(--shado
       var c = [];
       if (p.location) c.push(el('span', { text: p.location }));
       if (p.email) c.push(el('a', { href: 'mailto:' + p.email.trim(), text: p.email }));
-      if (p.phone) c.push(el('a', { href: 'tel:' + p.phone.replace(/[^\d+]/g, ''), text: p.phone }));
+      if (p.phone && !contactSection()) c.push(el('a', { href: 'tel:' + p.phone.replace(/[^\d+]/g, ''), text: p.phone }));
       contact = c.length ? el('div', { class: 'contact' }, c) : null;
     }
 
+    var cs = contactSection();
     var actions = isEdit
       ? el('div', {}, el('div', { class: 'btns' }, resumeEl(p)), linksEl(state.links, 'btns'))
       : (function () {
-          var kids = [resumeEl(p)].concat(linkAnchors(state.links, 'btn')).filter(Boolean);
+          var kids = [cs ? el('a', { class: 'btn primary', href: '#' + cs.id, text: 'Get in touch' }) : null, resumeEl(p)]
+            .concat(linkAnchors(state.links, 'btn')).filter(Boolean);
           return kids.length ? el('div', { class: 'btns' }, kids) : null;
         })();
+    var status = isEdit
+      ? el('div', { class: 'status' }, el('span', { class: 'dot' }), editable(p, 'status', 'span', '', 'Availability, e.g. Open to Summer 2027 internships'))
+      : (p.status ? el('div', { class: 'status' }, el('span', { class: 'dot' }), p.status) : null);
 
     var fun = state.fun !== false;
     return el('section', { class: 'hero', id: 'top' }, fun ? circuitEl() : null,
       el('div', { class: 'wrap hero-in' }, photoWrap,
       el('div', { class: 'hero-text' },
+        status,
         editable(p, 'name', 'h1', '', 'Your name'),
         editable(p, 'title', 'p', 'title', 'Headline, e.g. Mechanical Engineering Student'),
         editable(p, 'tagline', 'p', 'tagline', 'One or two sentences about what you do', true),
@@ -502,7 +598,7 @@ body:not(.editing) .card:hover{transform:translateY(-3px);box-shadow:var(--shado
 
   function resumeEl(p) {
     var r = p.resume;
-    if (!isEdit) return r.url ? el('a', { class: 'btn primary', href: safeUrl(r.url), target: '_blank', rel: 'noopener noreferrer', text: r.label || 'R\u00e9sum\u00e9' }) : null;
+    if (!isEdit) return r.url ? el('a', { class: 'btn', href: safeUrl(r.url), target: '_blank', rel: 'noopener noreferrer', text: r.label || 'R\u00e9sum\u00e9' }) : null;
     var up = async function () {
       var f = await pickFile('.pdf,.doc,.docx');
       if (!f) return;
@@ -566,7 +662,9 @@ body:not(.editing) .card:hover{transform:translateY(-3px);box-shadow:var(--shado
         btn('\u2193', function () { move(state.sections, idx, 1); }, 'Move section down'),
         btn('Delete', function () { remove(state.sections, idx, 'the "' + (s.title || 'untitled') + '" section'); }, 'Delete section', 'danger')) : null);
     var body = s.type === 'text' ? editable(s, 'body', 'div', 'prose', 'Write something here\u2026', true)
-             : s.type === 'tags' ? tagsEl(s) : cardsEl(s);
+             : s.type === 'tags' ? tagsEl(s)
+             : s.type === 'stats' ? statsEl(s)
+             : s.type === 'contact' ? contactEl(s) : cardsEl(s);
     return el('section', { id: s.id, class: 'sec' }, el('div', { class: 'wrap' }, head, body));
   }
 
@@ -599,24 +697,164 @@ body:not(.editing) .card:hover{transform:translateY(-3px);box-shadow:var(--shado
       btn('+ Add item', function () { s.items.push(newItem()); markDirty(); render(); }, 'Add item', 'btn')));
   }
 
+  // "Label: text" lines in descriptions get a bold label in view mode.
+  function richDesc(it) {
+    if (isEdit) return editable(it, 'description', 'p', 'desc', 'Description. Tip: start lines with Outcome:, My role:, What I did:, What went wrong:, Next:', true);
+    if (!it.description) return null;
+    return el('div', { class: 'desc' }, it.description.split('\n').filter(function (l) { return l.trim(); }).map(function (l) {
+      var m = l.match(/^([A-Za-z][A-Za-z '&\/]{1,24}):\s+(.*)$/);
+      return el('span', { class: 'ln' }, m ? [el('strong', { text: m[1] + ': ' }), m[2]] : l);
+    }));
+  }
+
+  async function addPhotos(it) {
+    var files = await pickFile('image/*', true);
+    if (!files || !files.length) return;
+    for (var k = 0; k < files.length; k++) {
+      var path = await doUpload(files[k], 'images');
+      if (path) { it.images.push({ url: path, caption: '' }); markDirty(); }
+    }
+    render();
+  }
+
+  function galleryEditEl(it) {
+    return el('div', {},
+      el('div', { class: 'gal-edit' }, it.images.map(function (g, gi) {
+        return el('div', { class: 'g' },
+          el('img', { src: media(g.url), alt: '' }),
+          editable(g, 'caption', 'div', '', gi === 0 ? 'Caption (cover)' : 'Caption'),
+          el('div', { class: 'ctl' },
+            gi > 0 ? btn('\u2605', function () { it.images.unshift(it.images.splice(gi, 1)[0]); markDirty(); render(); }, 'Make this the cover photo') : null,
+            btn('\u2190', function () { move(it.images, gi, -1); }, 'Move photo left'),
+            btn('\u00d7', function () { remove(it.images, gi); }, 'Remove photo', 'danger')));
+      })),
+      el('div', { style: 'margin-top:8px' }, btn('+ Add photos', function () { addPhotos(it); }, 'Upload one or more photos', 'x')));
+  }
+
   function cardEl(it, s, i) {
-    var up = function () { uploadInto(it, 'image', 'images', 'image/*'); };
-    var img = null;
-    if (it.image) img = el('img', { class: 'card-img', src: media(it.image), alt: it.title || '', loading: 'lazy' });
-    else if (isEdit) img = el('div', { class: 'card-img ph-img', role: 'button', tabindex: '0', text: '+ Add image', onclick: up, onkeydown: enterClick });
+    var imgs = it.images, img = null;
+    if (imgs.length) {
+      img = el('button', { type: 'button', class: 'cover-wrap', 'aria-label': 'Open photos of ' + (it.title || 'this item'), onclick: function () { openLightbox(imgs, 0); } },
+        el('img', { class: 'card-img', src: media(imgs[0].url), alt: imgs[0].caption || it.title || '', loading: 'lazy' }),
+        imgs.length > 1 ? el('span', { class: 'count', text: imgs.length + ' photos' }) : null);
+    } else if (isEdit) {
+      img = el('div', { class: 'card-img ph-img', role: 'button', tabindex: '0', text: '+ Add photos', onclick: function () { addPhotos(it); }, onkeydown: enterClick });
+    }
+    var thumbs = !isEdit && imgs.length > 1 ? el('div', { class: 'thumbs' }, imgs.slice(1, 7).map(function (g, gi) {
+      return el('button', { type: 'button', 'aria-label': 'Open photo ' + (gi + 2), onclick: function () { openLightbox(imgs, gi + 1); } },
+        el('img', { src: media(g.url), alt: g.caption || '', loading: 'lazy' }));
+    })) : null;
     var body = el('div', { class: 'card-body' },
       el('div', { class: 'card-top' }, editable(it, 'title', 'h3', '', 'Title'), editable(it, 'date', 'span', 'meta', 'Date or period')),
       editable(it, 'subtitle', 'div', 'sub', 'Subtitle, role or organization'),
-      editable(it, 'description', 'p', 'desc', 'Description', true),
+      editable(it, 'highlight', 'span', 'hl', 'Key result, e.g. \u221230% cleanup time'),
+      richDesc(it),
+      thumbs,
+      isEdit ? galleryEditEl(it) : null,
       linksEl(it.links, 'mini-links'),
       filesEl(it.files));
     var ctl = isEdit ? el('div', { class: 'card-ctl ctl' },
-      it.image ? btn('Change image', up) : null,
-      it.image ? btn('Remove image', function () { it.image = ''; markDirty(); render(); }) : null,
       btn('\u2191', function () { move(s.items, i, -1); }, 'Move item up'),
       btn('\u2193', function () { move(s.items, i, 1); }, 'Move item down'),
       btn('Delete', function () { remove(s.items, i, 'this item'); }, 'Delete item', 'danger')) : null;
     return el('article', { class: 'card' }, img, el('div', { class: 'card-main' }, body, ctl));
+  }
+
+  function contactSection() {
+    for (var k = 0; k < state.sections.length; k++) if (state.sections[k].type === 'contact') return state.sections[k];
+    return null;
+  }
+
+  function statsEl(s) {
+    var grid = el('div', { class: 'stats' }, s.items.map(function (it, i) {
+      return el('div', { class: 'stat' },
+        editable(it, 'title', 'span', 'val', 'Number'),
+        editable(it, 'subtitle', 'span', 'lab', 'What it measures'),
+        isEdit ? el('div', { class: 'ctl' },
+          btn('\u2190', function () { move(s.items, i, -1); }, 'Move left'),
+          btn('\u2192', function () { move(s.items, i, 1); }, 'Move right'),
+          btn('Delete', function () { remove(s.items, i, 'this stat'); }, 'Delete stat', 'danger')) : null);
+    }));
+    if (!isEdit) return grid;
+    return el('div', {}, grid, el('div', { class: 'add-row' },
+      btn('+ Add stat', function () { s.items.push(newItem()); markDirty(); render(); }, 'Add stat', 'btn')));
+  }
+
+  function copyText(t, b) {
+    var done = function () { var o = b.textContent; b.textContent = 'Copied'; setTimeout(function () { b.textContent = o; }, 1400); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(done, function () {});
+    else { var ta = el('textarea', { style: 'position:fixed;opacity:0' }); ta.value = t; document.body.append(ta); ta.select(); try { document.execCommand('copy'); done(); } catch (e) {} ta.remove(); }
+  }
+
+  function contactEl(s) {
+    var p = state.profile;
+    var rows = [];
+    if (p.email) {
+      var cb = el('button', { type: 'button', class: 'copy', text: 'Copy' });
+      cb.addEventListener('click', function () { copyText(p.email, cb); });
+      rows.push(el('li', {}, el('span', { class: 'k', text: 'Email' }), el('a', { href: 'mailto:' + p.email.trim(), text: p.email }), cb));
+    }
+    if (p.phone) rows.push(el('li', {}, el('span', { class: 'k', text: 'Phone' }), el('a', { href: 'tel:' + p.phone.replace(/[^\d+]/g, ''), text: p.phone })));
+    linkAnchors(state.links).forEach(function (a) {
+      rows.push(el('li', {}, el('span', { class: 'k', text: a.textContent }), el('a', { href: a.href, target: '_blank', rel: 'noopener noreferrer', text: prettyUrl(a.href) })));
+    });
+    if (p.location) rows.push(el('li', {}, el('span', { class: 'k', text: 'Based in' }), el('span', { text: p.location })));
+
+    var left = el('div', {},
+      editable(s, 'body', 'div', 'prose', 'A line inviting people to reach out', true),
+      isEdit ? el('p', { class: 'meta', text: 'Email, phone, links and location come from the top of the page. Edit them there.' }) : null,
+      el('ul', { class: 'contact-list' }, rows),
+      isEdit ? el('p', { class: 'meta' }, 'Form endpoint (optional): ', editable(s, 'endpoint', 'span', '', 'https://formspree.io/f/your-id'),
+        el('br'), 'Leave blank and the form opens the visitor\u2019s email app instead.') : null);
+
+    var name = el('input', { type: 'text', name: 'name', required: true, autocomplete: 'name' });
+    var from = el('input', { type: 'email', name: 'email', required: true, autocomplete: 'email' });
+    var msg = el('textarea', { name: 'message', required: true });
+    var note = el('p', { class: 'note', text: s.endpoint ? 'Messages come straight to my inbox.' : 'This opens your email app with the message filled in.' });
+    var send = el('button', { type: 'submit', class: 'btn primary', text: 'Send message' });
+    var form = el('form', { class: 'cform', onsubmit: async function (e) {
+      e.preventDefault();
+      if (isEdit) return;
+      var ep = safeUrl(s.endpoint);
+      if (ep && /^https:/i.test(ep)) {
+        send.disabled = true; send.textContent = 'Sending\u2026';
+        try {
+          var r = await fetch(ep, { method: 'POST', headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
+            body: JSON.stringify({ name: name.value, email: from.value, message: msg.value }) });
+          if (!r.ok) throw new Error();
+          form.reset(); note.className = 'note ok'; note.textContent = 'Thanks! Your message was sent. I\u2019ll get back to you soon.';
+        } catch (ex) {
+          note.className = 'note bad'; note.textContent = 'That didn\u2019t send. Please email me directly at ' + p.email + '.';
+        }
+        send.disabled = false; send.textContent = 'Send message';
+      } else if (p.email) {
+        var subject = 'Portfolio contact from ' + name.value;
+        var body = msg.value + '\n\n' + name.value + '\n' + from.value;
+        location.href = 'mailto:' + p.email.trim() + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      }
+    } },
+      el('label', {}, 'Your name', name), el('label', {}, 'Your email', from), el('label', {}, 'Message', msg),
+      send, note);
+    return el('div', { class: 'contact-grid' }, left, form);
+  }
+
+  /* lightbox */
+  function openLightbox(imgs, start) {
+    var idx = start;
+    var im = el('img', { alt: '' }), cap = el('div', { class: 'cap' });
+    var show = function () { im.src = media(imgs[idx].url); im.alt = imgs[idx].caption || ''; cap.textContent = imgs[idx].caption || ''; };
+    var close = function () { box.remove(); document.removeEventListener('keydown', key); };
+    var step = function (d) { idx = (idx + d + imgs.length) % imgs.length; show(); };
+    var key = function (e) { if (e.key === 'Escape') close(); if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); };
+    var box = el('div', { class: 'lightbox', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Photo viewer', onclick: function (e) { if (e.target === box) close(); } },
+      im, cap,
+      el('button', { type: 'button', class: 'lb-x', 'aria-label': 'Close', text: '\u00d7', onclick: close }),
+      imgs.length > 1 ? el('button', { type: 'button', class: 'lb-p', 'aria-label': 'Previous photo', text: '\u2039', onclick: function () { step(-1); } }) : null,
+      imgs.length > 1 ? el('button', { type: 'button', class: 'lb-n', 'aria-label': 'Next photo', text: '\u203a', onclick: function () { step(1); } }) : null);
+    document.addEventListener('keydown', key);
+    document.body.append(box);
+    show();
+    box.querySelector('.lb-x').focus();
   }
 
   function toolbarEl() {
@@ -643,8 +881,8 @@ body:not(.editing) .card:hover{transform:translateY(-3px);box-shadow:var(--shado
   }
 
   function addSection(title, type, layout) {
-    var s = { id: 's-' + uid(), type: type, title: title, layout: layout || 'list', body: '', tags: [], items: [] };
-    if (type === 'cards') s.items.push(newItem());
+    var s = { id: 's-' + uid(), type: type, title: title, layout: layout || 'list', body: '', endpoint: '', tags: [], items: [] };
+    if (type === 'cards' || type === 'stats') s.items.push(newItem());
     state.sections.push(s);
     markDirty(); render();
     var n = document.getElementById(s.id);
@@ -663,7 +901,8 @@ body:not(.editing) .card:hover{transform:translateY(-3px);box-shadow:var(--shado
     "At Amcor, Rudi tied radar safety sensors into the PLC logic of 4 case-packer machines.",
     "Perseverance's robotic arm on Mars is about 2.1 m (7 ft) long and carries a coring drill.",
     "Move your mouse near the top of the page. That arm is solving two-link inverse kinematics live.",
-    "Click the robot arm to make its gripper grab."
+    "Click the robot arm to make its gripper grab.",
+    "Keep scrolling. The drone on the left is delivering a package to the Contact section."
   ];
   var pointer = { x: -1, y: -1, t: 0 };
   window.addEventListener('pointermove', function (e) { pointer.x = e.clientX; pointer.y = e.clientY; pointer.t = performance.now(); }, { passive: true });
@@ -822,16 +1061,87 @@ body:not(.editing) .card:hover{transform:translateY(-3px);box-shadow:var(--shado
     es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); revealIO.unobserve(e.target); } });
   }, { rootMargin: '0px 0px -40px 0px' }) : null;
 
+  // Delivery drone that flies down the left margin as you scroll, then drops its package at the bottom.
+  var drone = null, lastY = window.scrollY, tilt = 0, droneRaf = 0;
+  function droneEl() {
+    var svg = svgEl('svg', { viewBox: '0 0 84 120', 'aria-hidden': 'true' });
+    var add = function (t, a) { var n = svgEl(t, a); svg.append(n); return n; };
+    var body = svgEl('g', { class: 'dbody' });
+    svg.append(body);
+    var b = function (t, a) { var n = svgEl(t, a); body.append(n); return n; };
+    b('line', { x1: 8, y1: 20, x2: 76, y2: 20, stroke: 'var(--text)', 'stroke-width': 4, 'stroke-linecap': 'round' });
+    b('line', { x1: 14, y1: 20, x2: 14, y2: 12, stroke: 'var(--text)', 'stroke-width': 3 });
+    b('line', { x1: 70, y1: 20, x2: 70, y2: 12, stroke: 'var(--text)', 'stroke-width': 3 });
+    b('ellipse', { class: 'prop', cx: 14, cy: 10, rx: 13, ry: 2.5, fill: 'var(--accent)', opacity: .85 });
+    b('ellipse', { class: 'prop', cx: 70, cy: 10, rx: 13, ry: 2.5, fill: 'var(--accent)', opacity: .85 });
+    b('rect', { x: 28, y: 15, width: 28, height: 14, rx: 5, fill: 'var(--surface)', stroke: 'var(--text)', 'stroke-width': 2.5 });
+    b('circle', { cx: 42, cy: 22, r: 2.5, fill: '#ff5a5a', class: 'led' });
+    b('path', { d: 'M30 29 L24 36 M54 29 L60 36', stroke: 'var(--text)', 'stroke-width': 2.5, 'stroke-linecap': 'round' });
+    var rope = add('line', { x1: 42, y1: 29, x2: 42, y2: 52, stroke: 'var(--muted)', 'stroke-width': 1.5, 'stroke-dasharray': '3 2' });
+    var box = svgEl('g', {});
+    box.append(svgEl('rect', { x: 32, y: 52, width: 20, height: 16, rx: 2, fill: '#c8955a', stroke: 'var(--text)', 'stroke-width': 2 }),
+      svgEl('line', { x1: 32, y1: 60, x2: 52, y2: 60, stroke: 'var(--text)', 'stroke-width': 1.5 }));
+    svg.append(box);
+    var wrap = el('div', { class: 'drone' }, svg, el('span', { class: 'tag', text: 'Package delivered! \u2193' }));
+    wrap._body = body; wrap._rope = rope; wrap._box = box;
+    return wrap;
+  }
+  function droneFrame() {
+    droneRaf = 0;
+    if (!drone) return;
+    var y = window.scrollY, max = Math.max(1, document.documentElement.scrollHeight - innerHeight);
+    var prog = Math.min(1, Math.max(0, y / max));
+    var v = y - lastY; lastY = y;
+    tilt += (Math.max(-14, Math.min(14, v * 0.6)) - tilt) * 0.25;
+    var top = 80 + prog * (innerHeight - 260);
+    drone.style.transform = 'translateY(' + top.toFixed(1) + 'px) rotate(' + tilt.toFixed(1) + 'deg)';
+    var drop = Math.max(0, (prog - 0.93) / 0.07);           // last 7% of the page lowers the package
+    var len = 23 + drop * 70;
+    drone._rope.setAttribute('y2', 29 + len);
+    drone._box.setAttribute('transform', 'translate(0 ' + (len - 23).toFixed(1) + ')');
+    drone.classList.toggle('delivered', drop >= 0.98);
+    if (Math.abs(tilt) > 0.2) droneRaf = requestAnimationFrame(droneFrame);  // settle back to level
+  }
+  function onScroll() { if (drone && !droneRaf) droneRaf = requestAnimationFrame(droneFrame); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  function updateDrone() {
+    var want = !isEdit && state.fun !== false && !reduceMotion;
+    if (!want) { if (drone) { drone.remove(); drone = null; } return; }
+    if (!drone) { drone = droneEl(); document.body.append(drone); }
+    lastY = window.scrollY; droneFrame();
+  }
+
+  // Count numeric stats up from zero when they scroll into view.
+  var countIO = (!reduceMotion && 'IntersectionObserver' in window) ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      countIO.unobserve(e.target);
+      var n = e.target, txt = n.getAttribute('data-final'), m = txt.match(/^([^\d]*)(\d+(?:\.\d+)?)(.*)$/);
+      if (!m) return;
+      var target = parseFloat(m[2]), dec = (m[2].split('.')[1] || '').length, t0 = performance.now();
+      (function tick(now) {
+        var k = Math.min(1, (now - t0) / 1100), ease = 1 - Math.pow(1 - k, 3);
+        n.textContent = m[1] + (target * ease).toFixed(dec) + m[3];
+        if (k < 1) requestAnimationFrame(tick); else n.textContent = txt;
+      })(t0);
+    });
+  }, { threshold: 0.6 }) : null;
+
   function afterRender() {
     var hero = document.getElementById('top');
     if (heroIO) { heroIO.disconnect(); if (hero) heroIO.observe(hero); }
     if (!(state.fun !== false)) arm.svg = null;
     startArm();
     updateBot();
+    updateDrone();
     if (revealIO && !isEdit && state.fun !== false) {
-      document.querySelectorAll('.sec .sec-head, .sec .card, .sec .chips, .sec .prose').forEach(function (n) {
+      document.querySelectorAll('.sec .sec-head, .sec .card, .sec .chips, .sec .prose, .sec .stat, .sec .cform').forEach(function (n) {
         n.classList.add('reveal'); revealIO.observe(n);
       });
+    }
+    if (countIO && !isEdit) {
+      document.querySelectorAll('.stat .val').forEach(function (n) { n.setAttribute('data-final', n.textContent); countIO.observe(n); });
     }
   }
 
