@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "theme": "classic",
+  "fun": true,
+  "profile": {
+    "name": "Anirudh Aatipamula",
+    "title": "Mechanical Engineering Student · Robotics & Automation",
+    "tagline": "Mechanical engineering junior at the University of Kansas. I design, build and automate things, from PLC-integrated safety systems on a production line to a Pixhawk delivery drone. Robotics is where I'm headed next.",
+    "location": "Lawrence, KS",
+    "email": "rudianirudh@gmail.com",
+    "phone": "",
+    "photo": "",
+    "resume": {
+      "label": "",
+      "url": ""
+    }
+  },
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/anirudh-aatipamula-7959b9271"
+    },
+    {
+      "label": "GitHub",
+      "url": ""
+    }
+  ],
+  "sections": [
+    {
+      "id": "about",
+      "type": "text",
+      "title": "About Me",
+      "body": "[Hook: one sentence on who you are and what you like to build.]\n\n[Right now: KU mechanical engineering junior, your Amcor internship, and the one result you are proudest of.]\n\n[Why robotics: the project or moment that got you hooked, and what part of it you enjoy most (mechanical design, controls, programming).]\n\n[What you are looking for: Summer 2027 internships, undergraduate research at KU, and the kinds of teams you want to work on.]\n\n[Outside engineering: one or two personal things, like lifting, golf, running, hiking or crochet.]"
+    },
+    {
+      "id": "experience",
+      "type": "cards",
+      "layout": "list",
+      "title": "Experience",
+      "items": [
+        {
+          "title": "Thermoform Engineering Intern",
+          "subtitle": "Amcor, Lawrence, KS",
+          "date": "May 2025 – Aug 2026",
+          "description": "• Led a safety initiative after 3 near-miss incidents: specified and installed radar sensors on 4 case-packer machines, programmed Rockwell Studio 5000 PLC logic to integrate them with the case-packer controls, and coordinated vendors.\n• Trained operators and maintenance leadership in 3 sessions on sensor operation, troubleshooting and diagnostics.\n• Designed and commissioned an automated cup lid recovery system (7.5 HP centrifugal blower, custom ducting), cutting operator cleanup time 30% in before/after timing. It runs in daily production on Line 6.\n• Designed a remote filter box relocation for 6 edge cooler fans on 2 rotary lines (CNC aluminum mount, filter housing, pressure gauge), cutting filter replacement time 50% with no machine disassembly.\n• Produced CAD models, detailed drawings and a BOM for a 12+ part pusher assembly.\n• Designed and 3D printed production tooling on a Bambu Lab X1C: a cup-stack measurement jig and a conveyor rail extension that prevents lid jams.",
+          "image": "",
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Wheels/Tires Apprentice",
+          "subtitle": "Jayhawk Motorsport Club, Formula-style race car",
+          "date": "Aug 2024 – May 2025",
+          "description": "• Designed and fabricated wheel components under senior team mentorship, laying up carbon fiber (3k, 6k, unidirectional) for 10 wheels.\n• Vacuum-bagged each layup and oven-cured the wheels at high temperature.\n• Organized Patran output data in Excel to support prototype performance review.",
+          "image": "",
+          "links": [],
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "type": "cards",
+      "layout": "grid",
+      "title": "Projects",
+      "items": [
+        {
+          "title": "Delivery Drone",
+          "subtitle": "Pixhawk 2.4.8 · Mission Planner · PS4 controller",
+          "date": "May 2025 – Present",
+          "description": "Built a drone from frame to flight controller: assembled the frame and wired the motors, ESCs, battery and Pixhawk. Configured the Pixhawk in Mission Planner and fixed connection issues with new drivers and cables. Integrated a PS4 controller as a joystick and resolved arming failures by recalibrating axes and tuning deadzones. Wrote the BOM, tracked costs against a $400 budget and set a timeline with goals. Currently tuning takeoff stability.",
+          "image": "",
+          "links": [
+            {
+              "label": "Build documentation",
+              "url": "https://docs.google.com/document/d/1jXXiNsPvcKCh0IQ-32fBS_igg_Yfi57MtOT7Yq_fZOI/edit?usp=sharing"
+            }
+          ],
+          "files": []
+        },
+        {
+          "title": "Arduino Playing Card Dispenser",
+          "subtitle": "Arduino · C++ · team build, KU School of Engineering",
+          "date": "Sep 2024 – Nov 2024",
+          "description": "Designed and built an automated card dispenser that deals a full 52-card deck in 15 seconds, built from an Arduino kit, cardboard and household materials to 4-H robotics competition rules. Published the full build guide on Instructables.",
+          "image": "",
+          "links": [
+            {
+              "label": "Instructables build guide",
+              "url": ""
+            }
+          ],
+          "files": []
+        },
+        {
+          "title": "Hair Dryer Reverse Engineering",
+          "subtitle": "SolidWorks · 3D printing · airflow testing · team of 4",
+          "date": "Jan 2025 – Mar 2025",
+          "description": "Disassembled a Revlon hair dryer, documented each significant part's dimensions, material and function, then reassembled it. Built a full SolidWorks assembly with part drawings and material specifications. Designed a 3D-printed airflow attachment that increased paper deflection angle 10% versus the stock nozzle in a comparative airflow test.",
+          "image": "",
+          "links": [
+            {
+              "label": "Team documentation and drawings",
+              "url": "https://drive.google.com/drive/folders/14cnxT2UOyGfdBtiOPTsbt0BsFwQrN7Ds?usp=sharing"
+            }
+          ],
+          "files": []
+        },
+        {
+          "title": "Case-Packer Radar Safety System",
+          "subtitle": "Rockwell Studio 5000 · radar sensors · PLC integration",
+          "date": "Amcor",
+          "description": "Responded to 3 near-miss incidents by specifying radar sensors for 4 case-packer machines and writing the PLC logic that ties them into the machine controls. Coordinated vendors and trained operators and maintenance leadership on operation and diagnostics.",
+          "image": "",
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Automated Cup Lid Recovery System",
+          "subtitle": "7.5 HP centrifugal blower · custom ducting",
+          "date": "Amcor",
+          "description": "Designed and commissioned a blower-driven system that recovers stray cup lids automatically, cutting operator cleanup time 30% in before/after timing. In daily production on Line 6.",
+          "image": "",
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Remote Filter Box Relocation",
+          "subtitle": "CNC aluminum mount · filter housing · pressure gauge",
+          "date": "Amcor",
+          "description": "Relocated the filters for 6 edge cooler fans on 2 rotary lines to a remote box, so filters can be changed without disassembling the machine. Cut filter replacement time 50% in before/after timing.",
+          "image": "",
+          "links": [],
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "type": "cards",
+      "layout": "list",
+      "title": "Education",
+      "items": [
+        {
+          "title": "B.S. Mechanical Engineering",
+          "subtitle": "University of Kansas, Lawrence, KS",
+          "date": "Expected May 2028",
+          "description": "GPA: 3.71 / 4.0\nHonor Roll, Spring 2026",
+          "image": "",
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "High School Diploma",
+          "subtitle": "Blue Valley Northwest High School, Overland Park, KS",
+          "date": "Graduated May 2024",
+          "description": "",
+          "image": "",
+          "links": [],
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "involvement",
+      "type": "cards",
+      "layout": "list",
+      "title": "Leadership & Activities",
+      "items": [
+        {
+          "title": "Engineering Fundamentals Grader",
+          "subtitle": "ME 101, KU School of Engineering",
+          "date": "",
+          "description": "",
+          "image": "",
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Member",
+          "subtitle": "American Society of Mechanical Engineers (ASME), KU",
+          "date": "",
+          "description": "",
+          "image": "",
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Member",
+          "subtitle": "Engineers Without Borders, KU",
+          "date": "",
+          "description": "",
+          "image": "",
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Mentee",
+          "subtitle": "Jayhawk Motorsport Club Mentorship Program",
+          "date": "",
+          "description": "",
+          "image": "",
+          "links": [],
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "type": "cards",
+      "layout": "grid",
+      "title": "Skills",
+      "items": [
+        {
+          "title": "CAD & Simulation",
+          "subtitle": "",
+          "date": "",
+          "description": "SolidWorks (parts, assemblies, drawings), Adams View, technical drawings, BOMs, TinkerCAD",
+          "image": "",
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Controls & Programming",
+          "subtitle": "",
+          "date": "",
+          "description": "Rockwell Studio 5000 (PLC), SafeRS Designer, Arduino, C++, MATLAB, Python, Mission Planner, ROS 2 (learning)",
+          "image": "",
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Manufacturing",
+          "subtitle": "",
+          "date": "",
+          "description": "Manual mill, CNC machining, composite layups, 3D printing (Bambu Lab, OrcaSlicer), JDE, Excel",
+          "image": "",
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Materials Testing",
+          "subtitle": "",
+          "date": "",
+          "description": "Tensile testing, 3-point and 4-point bend testing with strain gauges",
+          "image": "",
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Standards & Practices",
+          "subtitle": "",
+          "date": "",
+          "description": "NEC, OSHA 29 CFR 1910.212, SOP development, 5S",
+          "image": "",
+          "links": [],
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "coursework",
+      "type": "tags",
+      "title": "Relevant Coursework",
+      "tags": [
+        "Thermodynamics",
+        "Fluid Mechanics",
+        "Dynamics",
+        "Dynamics Simulations",
+        "Mechanics of Materials",
+        "Science of Materials",
+        "Engineering Materials Lab",
+        "Statics",
+        "Numerical Analysis",
+        "Digital Computational Methods",
+        "Computer Graphics",
+        "Differential Equations",
+        "Calculus III",
+        "Statistics",
+        "Physics I & II"
+      ]
+    },
+    {
+      "id": "certifications",
+      "type": "cards",
+      "layout": "list",
+      "title": "Certifications",
+      "items": [
+        {
+          "title": "Certified SOLIDWORKS Associate (CSWA)",
+          "subtitle": "Dassault Systèmes",
+          "date": "In progress",
+          "description": "",
+          "image": "",
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "MATLAB Onramp and Simulink Onramp",
+          "subtitle": "MathWorks",
+          "date": "In progress",
+          "description": "",
+          "image": "",
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Python Essentials 1",
+          "subtitle": "Cisco Networking Academy",
+          "date": "In progress",
+          "description": "",
+          "image": "",
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "IBM Generative AI Engineering Professional Certificate",
+          "subtitle": "IBM, via Coursera",
+          "date": "In progress",
+          "description": "",
+          "image": "",
+          "links": [],
+          "files": []
+        },
+        {
+          "title": "Claude Certified Architect: Foundations",
+          "subtitle": "Anthropic",
+          "date": "In progress",
+          "description": "",
+          "image": "",
+          "links": [],
+          "files": []
+        }
+      ]
+    }
+  ]
+}

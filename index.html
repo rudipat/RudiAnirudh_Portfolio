@@ -125,6 +125,49 @@ body.editing{padding-bottom:76px}
 .modal .m-primary{background:#111827;color:#fff;border-color:#111827}
 .modal button:disabled{opacity:.6;cursor:wait}
 
+/* robotics fun */
+.hero{position:relative;overflow:hidden}
+.hero>.wrap{position:relative;z-index:1}
+.circuit{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.circuit .trace{stroke:var(--accent);stroke-width:2;fill:none;opacity:.14}
+.circuit .pad{fill:var(--accent);opacity:.22}
+.circuit .pulse{stroke:var(--accent);stroke-width:3;fill:none;stroke-linecap:round;stroke-dasharray:16 900;stroke-dashoffset:0;opacity:.6;animation:flow 6s linear infinite}
+.circuit .pulse:nth-of-type(2n){animation-duration:7.5s;animation-delay:-2s}
+.circuit .pulse:nth-of-type(3n){animation-duration:5s;animation-delay:-4s}
+@keyframes flow{to{stroke-dashoffset:-916}}
+.hero-art{width:230px;height:250px;flex:none;overflow:visible;cursor:pointer;touch-action:manipulation}
+.hero-art .arm-base{fill:var(--text);opacity:.85}
+.hero-art .link{stroke:var(--accent);stroke-width:14;stroke-linecap:round}
+.hero-art .l2{stroke-width:11}
+.hero-art .joint{fill:var(--surface);stroke:var(--text);stroke-width:3}
+.hero-art .grip path{stroke:var(--text);stroke-width:4;stroke-linecap:round;fill:none}
+.hero-art .led{fill:#ff5a5a;animation:led 1.6s steps(2) infinite}
+.hero-art .hint{fill:var(--muted);font:12px var(--font-body);text-anchor:middle}
+@keyframes led{50%{opacity:.25}}
+.bot{position:fixed;right:18px;bottom:18px;z-index:40;display:flex;align-items:flex-end;gap:8px;transform:translateY(160%);transition:transform .55s cubic-bezier(.3,1.6,.5,1)}
+.bot.show{transform:none}
+.bubble{max-width:270px;background:var(--surface);color:var(--text);border:1px solid var(--border);box-shadow:0 8px 30px rgba(0,0,0,.15);border-radius:14px 14px 4px 14px;padding:10px 28px 10px 12px;font-size:.86rem;line-height:1.45;position:relative}
+.bubble[hidden]{display:none}
+.bubble-x{position:absolute;top:4px;right:6px;border:0;background:none;color:var(--muted);cursor:pointer;font-size:1rem;line-height:1;padding:2px}
+.bot-btn{width:66px;height:66px;border:0;background:none;cursor:pointer;padding:0;flex:none}
+.bot-btn svg{width:100%;height:100%;overflow:visible;transition:transform .2s}
+.bot-btn:hover svg{transform:rotate(-6deg) translateY(-2px)}
+.bot-btn.wiggle svg{animation:wiggle .5s}
+@keyframes wiggle{25%{transform:rotate(-12deg)}75%{transform:rotate(10deg)}}
+.bot .eye{animation:blink 4.5s infinite;transform-box:fill-box;transform-origin:center}
+.bot .tip{animation:led 1.2s steps(2) infinite}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+.card{transition:transform .2s ease,box-shadow .2s ease}
+body:not(.editing) .card:hover{transform:translateY(-3px);box-shadow:var(--shadow),0 10px 28px rgba(0,0,0,.08)}
+@media (prefers-reduced-motion:reduce){
+  .circuit .pulse,.hero-art .led,.bot .eye,.bot .tip{animation:none}
+  .bot{transition:none}
+  .reveal{opacity:1;transform:none;transition:none}
+}
+@media (max-width:900px){ .hero-art{display:none} }
+
 @media (max-width:720px){
   .hero{padding:44px 0 24px}
   .hero-in{flex-direction:column;align-items:flex-start;gap:22px}
@@ -135,7 +178,8 @@ body.editing{padding-bottom:76px}
   .nav-links{display:none}
 }
 @media print{
-  .nav,.toolbar,.themes{display:none!important}
+  .nav,.toolbar,.themes,.bot,.hero-art,.circuit{display:none!important}
+  .reveal{opacity:1!important;transform:none!important}
   body{background:#fff;padding:0}
   .card{box-shadow:none;break-inside:avoid}
 }
@@ -171,7 +215,7 @@ body.editing{padding-bottom:76px}
     ]
   };
   var DEFAULT = {
-    version: 1, theme: 'classic',
+    version: 1, theme: 'classic', fun: true,
     profile: {
       name: 'Anirudh Aatipamula',
       title: 'Mechanical Engineering Student, University of Kansas',
@@ -290,6 +334,7 @@ body.editing{padding-bottom:76px}
     var out = {
       version: 1,
       theme: THEMES.some(function (t) { return t.id === s.theme; }) ? s.theme : 'classic',
+      fun: s.fun !== false,
       profile: {
         name: str(p.name), title: str(p.title), tagline: str(p.tagline), location: str(p.location),
         email: str(p.email), phone: str(p.phone), photo: str(p.photo), resume: { label: str(r.label), url: str(r.url) }
@@ -384,6 +429,7 @@ body.editing{padding-bottom:76px}
       isEdit ? toolbarEl() : null
     ]);
     window.scrollTo(sx, sy);
+    afterRender();
   }
 
   function navEl() {
@@ -439,12 +485,15 @@ body.editing{padding-bottom:76px}
           return kids.length ? el('div', { class: 'btns' }, kids) : null;
         })();
 
-    return el('section', { class: 'hero', id: 'top' }, el('div', { class: 'wrap hero-in' }, photoWrap,
+    var fun = state.fun !== false;
+    return el('section', { class: 'hero', id: 'top' }, fun ? circuitEl() : null,
+      el('div', { class: 'wrap hero-in' }, photoWrap,
       el('div', { class: 'hero-text' },
         editable(p, 'name', 'h1', '', 'Your name'),
         editable(p, 'title', 'p', 'title', 'Headline, e.g. Mechanical Engineering Student'),
         editable(p, 'tagline', 'p', 'tagline', 'One or two sentences about what you do', true),
-        contact, actions)));
+        contact, actions),
+      fun ? armEl() : null));
   }
   function enterClick(e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.currentTarget.click(); } }
   function field(label, obj, key, ph) {
@@ -584,6 +633,8 @@ body.editing{padding-bottom:76px}
     });
     return el('div', { class: 'toolbar', role: 'toolbar', 'aria-label': 'Editor' },
       el('strong', { text: 'Edit mode' }), statusEl, sel,
+      btn(state.fun !== false ? 'Robots: on' : 'Robots: off', function () {
+        state.fun = state.fun === false; markDirty(); render(); }, 'Show or hide the robot arm, circuit background and robot helper'),
       btn('Export', exportJson, 'Download a content.json backup'),
       btn('Import', importJson, 'Load a content.json file'),
       btn('Save', save, 'Commit changes to GitHub (Ctrl+S)', 'primary'),
@@ -598,6 +649,190 @@ body.editing{padding-bottom:76px}
     markDirty(); render();
     var n = document.getElementById(s.id);
     if (n) n.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  /* ---------- robotics fun ---------- */
+  var SVGNS = 'http://www.w3.org/2000/svg';
+  var reduceMotion = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var FACTS = [
+    "Hi, I'm Bolt! Click me for robot facts.",
+    "The word \u201crobot\u201d comes from Karel \u010capek's 1920 play R.U.R., from the Czech robota, meaning forced labor.",
+    "Unimate, the first industrial robot arm, started work on a General Motors line in 1961.",
+    "Rudi's Arduino card dispenser deals a full 52-card deck in 15 seconds.",
+    "Rudi's delivery drone flies on a Pixhawk 2.4.8, set up through Mission Planner with a PS4 controller as the joystick.",
+    "At Amcor, Rudi tied radar safety sensors into the PLC logic of 4 case-packer machines.",
+    "Perseverance's robotic arm on Mars is about 2.1 m (7 ft) long and carries a coring drill.",
+    "Move your mouse near the top of the page. That arm is solving two-link inverse kinematics live.",
+    "Click the robot arm to make its gripper grab."
+  ];
+  var pointer = { x: -1, y: -1, t: 0 };
+  window.addEventListener('pointermove', function (e) { pointer.x = e.clientX; pointer.y = e.clientY; pointer.t = performance.now(); }, { passive: true });
+
+  function svgEl(tag, attrs) {
+    var n = document.createElementNS(SVGNS, tag);
+    Object.keys(attrs || {}).forEach(function (k) { n.setAttribute(k, attrs[k]); });
+    return n;
+  }
+
+  function circuitEl() {
+    var svg = svgEl('svg', { class: 'circuit', viewBox: '0 0 1200 420', preserveAspectRatio: 'xMidYMid slice', 'aria-hidden': 'true' });
+    var traces = ['M0 80 H220 L260 120 H520', 'M1200 60 H980 L940 100 H760 L730 130', 'M0 340 H160 L200 300 H420',
+      'M1200 350 H1040 L1000 310 H860', 'M600 420 V360 L640 320 H720', 'M0 200 H90 L120 230 H300'];
+    var pads = [[520, 120], [730, 130], [420, 300], [860, 310], [720, 320], [300, 230]];
+    traces.forEach(function (d) { svg.append(svgEl('path', { class: 'trace', d: d })); });
+    pads.forEach(function (p) { svg.append(svgEl('circle', { class: 'pad', cx: p[0], cy: p[1], r: 5 })); });
+    if (!reduceMotion) traces.forEach(function (d) { svg.append(svgEl('path', { class: 'pulse', d: d })); });
+    return svg;
+  }
+
+  // Two-link planar arm. Base joint at (BX, BY) in a 240 x 260 viewBox.
+  var BX = 120, BY = 214, L1 = 90, L2 = 80;
+  var arm = { svg: null, x: 150, y: 70, grip: 0, g: 0, running: false, visible: true };
+  function armEl() {
+    var svg = svgEl('svg', { class: 'hero-art', viewBox: '0 0 240 260', role: 'img', 'aria-label': 'Animated robot arm' });
+    var base = svgEl('g', { class: 'arm-base' });
+    base.append(svgEl('rect', { x: 74, y: 236, width: 92, height: 14, rx: 4 }), svgEl('path', { d: 'M94 236 L104 212 H136 L146 236 Z' }));
+    var grip = svgEl('g', { class: 'grip' });
+    grip.append(svgEl('path', { class: 'palm', d: 'M0 -13 V13' }), svgEl('path', { class: 'f1', d: 'M0 -9 H17' }),
+      svgEl('path', { class: 'f2', d: 'M0 9 H17' }), svgEl('circle', { class: 'led', cx: -3, cy: 0, r: 3 }));
+    svg.append(base, svgEl('line', { class: 'link l1' }), svgEl('line', { class: 'link l2' }),
+      svgEl('circle', { class: 'joint j0', cx: BX, cy: BY, r: 11 }), svgEl('circle', { class: 'joint j1', r: 9 }), grip,
+      svgEl('text', { class: 'hint', x: 120, y: 18 }));
+    svg.lastChild.textContent = 'click me';
+    svg.addEventListener('click', function () {
+      arm.grip = 1;
+      setTimeout(function () { arm.grip = 0; }, 450);
+    });
+    arm.svg = svg;
+    return svg;
+  }
+  function solveArm(tx, ty) {
+    var dx = tx - BX, dy = Math.min(ty, BY - 12) - BY, d = Math.hypot(dx, dy);
+    var maxR = L1 + L2 - 2, minR = 35;
+    if (d > maxR) { dx *= maxR / d; dy *= maxR / d; d = maxR; }
+    if (d < minR) { if (d < 1e-3) { dx = 0; dy = -minR; } else { dx *= minR / d; dy *= minR / d; } d = minR; }
+    var c2 = Math.max(-1, Math.min(1, (d * d - L1 * L1 - L2 * L2) / (2 * L1 * L2)));
+    var best = null;
+    [1, -1].forEach(function (s) {
+      var a2 = s * Math.acos(c2);
+      var a1 = Math.atan2(dy, dx) - Math.atan2(L2 * Math.sin(a2), L1 + L2 * Math.cos(a2));
+      var ex = BX + L1 * Math.cos(a1), ey = BY + L1 * Math.sin(a1);
+      if (!best || ey < best.ey) best = { a1: a1, a2: a2, ex: ex, ey: ey };   // keep the elbow up
+    });
+    best.px = best.ex + L2 * Math.cos(best.a1 + best.a2);
+    best.py = best.ey + L2 * Math.sin(best.a1 + best.a2);
+    return best;
+  }
+  function drawArm() {
+    var s = arm.svg; if (!s || !s.isConnected) return;
+    var k = solveArm(arm.x, arm.y);
+    var l1 = s.querySelector('.l1'), l2 = s.querySelector('.l2');
+    l1.setAttribute('x1', BX); l1.setAttribute('y1', BY); l1.setAttribute('x2', k.ex); l1.setAttribute('y2', k.ey);
+    l2.setAttribute('x1', k.ex); l2.setAttribute('y1', k.ey); l2.setAttribute('x2', k.px); l2.setAttribute('y2', k.py);
+    var j1 = s.querySelector('.j1'); j1.setAttribute('cx', k.ex); j1.setAttribute('cy', k.ey);
+    var gp = 9 - 6 * arm.g;
+    s.querySelector('.f1').setAttribute('d', 'M0 ' + (-gp) + ' H17');
+    s.querySelector('.f2').setAttribute('d', 'M0 ' + gp + ' H17');
+    s.querySelector('.grip').setAttribute('transform', 'translate(' + k.px.toFixed(1) + ' ' + k.py.toFixed(1) + ') rotate(' + ((k.a1 + k.a2) * 180 / Math.PI).toFixed(1) + ')');
+  }
+  function armTick(now) {
+    if (!arm.svg || !arm.svg.isConnected || !arm.visible || document.hidden) { arm.running = false; return; }
+    var tx, ty, idle = pointer.t === 0 || now - pointer.t > 2500;
+    if (idle) { tx = 120 + 70 * Math.sin(now / 1500); ty = 92 + 34 * Math.sin(now / 750); }
+    else {
+      var r = arm.svg.getBoundingClientRect();
+      tx = (pointer.x - r.left) / r.width * 240; ty = (pointer.y - r.top) / r.height * 260;
+    }
+    arm.x += (tx - arm.x) * 0.1; arm.y += (ty - arm.y) * 0.1;
+    arm.g += (arm.grip - arm.g) * 0.3;
+    drawArm();
+    requestAnimationFrame(armTick);
+  }
+  function startArm() {
+    if (!arm.svg) return;
+    drawArm();
+    if (reduceMotion || arm.running) return;
+    arm.running = true;
+    requestAnimationFrame(armTick);
+  }
+  var heroIO = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { arm.visible = e.isIntersecting; if (e.isIntersecting) startArm(); });
+  }) : null;
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) startArm(); });
+
+  // Bolt, the helper robot that pops in with facts.
+  var bot = null, factIdx = 0, botTimer = null;
+  function botEl() {
+    var svg = svgEl('svg', { viewBox: '0 0 64 64', 'aria-hidden': 'true' });
+    svg.append(
+      svgEl('line', { x1: 32, y1: 4, x2: 32, y2: 12, stroke: 'var(--text)', 'stroke-width': 2.5 }),
+      svgEl('circle', { class: 'tip', cx: 32, cy: 4, r: 3.5, fill: 'var(--accent)' }),
+      svgEl('rect', { x: 5, y: 24, width: 6, height: 11, rx: 2, fill: 'var(--text)' }),
+      svgEl('rect', { x: 53, y: 24, width: 6, height: 11, rx: 2, fill: 'var(--text)' }),
+      svgEl('rect', { x: 20, y: 47, width: 24, height: 13, rx: 4, fill: 'var(--accent)' }),
+      svgEl('rect', { x: 10, y: 12, width: 44, height: 35, rx: 10, fill: 'var(--surface)', stroke: 'var(--text)', 'stroke-width': 2.5 }),
+      svgEl('rect', { x: 16, y: 18, width: 32, height: 21, rx: 6, fill: 'var(--text)' }));
+    var eyes = svgEl('g', { class: 'pupils' });
+    eyes.append(svgEl('circle', { class: 'eye', cx: 25, cy: 27, r: 3.6, fill: 'var(--accent)' }),
+      svgEl('circle', { class: 'eye', cx: 39, cy: 27, r: 3.6, fill: 'var(--accent)' }));
+    svg.append(eyes, svgEl('path', { d: 'M26 33 Q32 37 38 33', stroke: 'var(--accent)', 'stroke-width': 2, fill: 'none', 'stroke-linecap': 'round' }));
+    var text = el('span', { class: 'bubble-text', 'aria-live': 'polite', text: FACTS[0] });
+    var bubble = el('div', { class: 'bubble' }, text,
+      el('button', { type: 'button', class: 'bubble-x', 'aria-label': 'Hide robot helper', text: '\u00d7', onclick: function () {
+        SS.set('pf_bot_off', '1'); hideBot(); } }));
+    var b = el('button', { type: 'button', class: 'bot-btn', 'aria-label': 'Robot helper: show the next robot fact', onclick: function () {
+      factIdx = (factIdx + 1) % FACTS.length;
+      text.textContent = FACTS[factIdx];
+      bubble.hidden = false; autoHide();
+      b.classList.remove('wiggle'); void b.offsetWidth; b.classList.add('wiggle');
+    } }, svg);
+    var hideT = null;
+    function autoHide() { clearTimeout(hideT); hideT = setTimeout(function () { bubble.hidden = true; }, 10000); }
+    var wrap = el('div', { class: 'bot' }, bubble, b);
+    wrap._eyes = eyes; wrap._autoHide = autoHide;
+    return wrap;
+  }
+  function hideBot() {
+    clearTimeout(botTimer);
+    if (!bot) return;
+    var b = bot; bot = null;
+    b.classList.remove('show');
+    setTimeout(function () { b.remove(); }, reduceMotion ? 0 : 600);
+  }
+  function updateBot() {
+    var want = !isEdit && state.fun !== false && !SS.get('pf_bot_off');
+    if (!want) { hideBot(); return; }
+    if (bot) return;
+    bot = botEl();
+    document.body.append(bot);
+    var b = bot;
+    botTimer = setTimeout(function () { b.classList.add('show'); b._autoHide(); }, reduceMotion ? 0 : 3500);
+  }
+  (function eyeLoop() {
+    if (bot && bot._eyes && pointer.t && !reduceMotion) {
+      var r = bot.querySelector('.bot-btn').getBoundingClientRect();
+      var dx = pointer.x - (r.left + r.width / 2), dy = pointer.y - (r.top + r.height / 2), d = Math.hypot(dx, dy) || 1;
+      var m = Math.min(2.6, d / 60);
+      bot._eyes.setAttribute('transform', 'translate(' + (dx / d * m).toFixed(2) + ' ' + (dy / d * m).toFixed(2) + ')');
+    }
+    setTimeout(function () { requestAnimationFrame(eyeLoop); }, 50);
+  })();
+
+  var revealIO = (!reduceMotion && 'IntersectionObserver' in window) ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); revealIO.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -40px 0px' }) : null;
+
+  function afterRender() {
+    var hero = document.getElementById('top');
+    if (heroIO) { heroIO.disconnect(); if (hero) heroIO.observe(hero); }
+    if (!(state.fun !== false)) arm.svg = null;
+    startArm();
+    updateBot();
+    if (revealIO && !isEdit && state.fun !== false) {
+      document.querySelectorAll('.sec .sec-head, .sec .card, .sec .chips, .sec .prose').forEach(function (n) {
+        n.classList.add('reveal'); revealIO.observe(n);
+      });
+    }
   }
 
   /* ---------- GitHub API ---------- */
