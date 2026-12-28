@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "theme": "classic",
+  "theme": "midnight",
   "fun": true,
   "profile": {
+    "status": "Incoming Kalmar Ottawa intern (Summer 2027) · Open to robotics research at KU and beyond",
     "name": "Anirudh Aatipamula",
     "title": "Mechanical Engineering Student · Robotics & Automation",
-    "tagline": "Mechanical engineering junior at the University of Kansas. I design, build and automate things, from PLC-integrated safety systems on a production line to a Pixhawk delivery drone. Robotics is where I'm headed next.",
-    "location": "Lawrence, KS",
+    "tagline": "Mechanical engineering junior at the University of Kansas. I design, build, and automate machines, from PLC-integrated safety systems on a production line to a Pixhawk delivery drone. My goal in the future is to pursue a research-based master's degree in robotics.",
+    "location": "Overland Park, KS",
     "email": "rudianirudh@gmail.com",
     "phone": "(913) 808-9493",
-    "photo": "",
+    "photo": "assets/images/my7toewr-me-holding-crream.jpg",
     "resume": {
-      "label": "",
-      "url": ""
-    },
-    "status": "Open to Summer 2027 internships in robotics, automation and mechanical design"
+      "label": "Résumé",
+      "url": "assets/docs/my7uc41k-anirudh-aatipamula-resume-1042026.pdf"
+    }
   },
   "links": [
     {
@@ -31,17 +31,25 @@
       "id": "about",
       "type": "text",
       "title": "About Me",
-      "body": "[Hook: one sentence on who you are and what you like to build.]\n\n[Right now: KU mechanical engineering junior, your Amcor internship, and the one result you are proudest of.]\n\n[Why robotics: the project or moment that got you hooked, and what part of it you enjoy most (mechanical design, controls, programming).]\n\n[What you are looking for: Summer 2027 internships, undergraduate research at KU, and the kinds of teams you want to work on.]\n\n[Outside engineering: one or two personal things, like lifting, golf, running, hiking or crochet.]"
+      "layout": "list",
+      "body": "Hi, I'm Anirudh Aatipamula, and I'm glad you're here! I'm a mechanical engineering junior at the University of Kansas who loves building things that move, light up, and run on their own.\nI'm expected to graduate in May 2028. For over a year, I was the thermoform engineering intern at Amcor, where I took on all kinds of projects. My favorite was an automated cup lid recovery system (I called it the cup lid sucker) that cut operator cleanup time by 30% and runs in daily production.\nI've always liked working with electronics, and at Amcor I got hands-on with a lot of electrical components, from radar safety sensors to PLCs. Robotics is where my mechanical engineering background and my love for electronics come together. With AI moving so fast, I'm also learning software like Python, C++, and ROS 2 so I can program, automate, and fine-tune my own robots.\nNext up, I'm joining Kalmar Ottawa as a Mechanical intern for Summer 2027, but I'm always open to new opportunities. I plan to earn a research-based master's in robotics, so my next goal is to join an undergraduate research team and help push real projects forward.\nOutside of engineering, I love staying active. Going to the gym, running, and hiking are my favorite ways to break a sweat. When I slow down, you'll find me on the golf course or crocheting something fun.",
+      "endpoint": "",
+      "tags": [],
+      "items": []
     },
     {
       "id": "currently",
       "type": "cards",
-      "layout": "grid",
       "title": "Currently",
+      "layout": "grid",
+      "body": "",
+      "endpoint": "",
+      "tags": [],
       "items": [
         {
+          "id": "8kuzm6v",
           "title": "Building",
-          "subtitle": "Delivery drone",
+          "subtitle": "ROS2 Robot Arm with Alexa Voice Control",
           "date": "",
           "highlight": "",
           "description": "Tuning takeoff stability on my Pixhawk delivery drone.",
@@ -50,6 +58,7 @@
           "files": []
         },
         {
+          "id": "qjo1bgm",
           "title": "Learning",
           "subtitle": "ROS 2 · MATLAB & Simulink · SolidWorks",
           "date": "",
@@ -60,6 +69,7 @@
           "files": []
         },
         {
+          "id": "rh223oc",
           "title": "Looking for",
           "subtitle": "Summer 2027 · KU research",
           "date": "",
@@ -75,8 +85,13 @@
       "id": "glance",
       "type": "stats",
       "title": "At a Glance",
+      "layout": "list",
+      "body": "",
+      "endpoint": "",
+      "tags": [],
       "items": [
         {
+          "id": "gvy1khe",
           "title": "30%",
           "subtitle": "less operator cleanup time from my cup lid recovery system",
           "date": "",
@@ -87,6 +102,7 @@
           "files": []
         },
         {
+          "id": "soq46dr",
           "title": "50%",
           "subtitle": "faster filter changes from my remote filter box",
           "date": "",
@@ -97,6 +113,7 @@
           "files": []
         },
         {
+          "id": "odzba32",
           "title": "4",
           "subtitle": "case-packer machines fitted with radar safety sensors I integrated",
           "date": "",
@@ -107,6 +124,7 @@
           "files": []
         },
         {
+          "id": "y407jgz",
           "title": "52 cards",
           "subtitle": "dealt in 15 seconds by my Arduino card dispenser",
           "date": "",
@@ -117,6 +135,7 @@
           "files": []
         },
         {
+          "id": "ugfg8zp",
           "title": "3.71",
           "subtitle": "GPA in mechanical engineering at KU",
           "date": "",
@@ -131,10 +150,14 @@
     {
       "id": "projects",
       "type": "cards",
-      "layout": "list",
       "title": "Featured Projects",
+      "layout": "list",
+      "body": "",
+      "endpoint": "",
+      "tags": [],
       "items": [
         {
+          "id": "b80ioyr",
           "title": "Case-Packer Radar Safety System",
           "subtitle": "Amcor · Rockwell Studio 5000 · radar sensors · PLC integration",
           "date": "2025 – 2026",
@@ -145,6 +168,7 @@
           "files": []
         },
         {
+          "id": "4k4o8dw",
           "title": "Delivery Drone",
           "subtitle": "Personal project · Pixhawk 2.4.8 · Mission Planner · PS4 controller",
           "date": "May 2025 – Present",
@@ -160,6 +184,7 @@
           "files": []
         },
         {
+          "id": "n1s747p",
           "title": "Automated Cup Lid Recovery System",
           "subtitle": "Amcor · 7.5 HP centrifugal blower · custom ducting",
           "date": "2025 – 2026",
@@ -170,6 +195,7 @@
           "files": []
         },
         {
+          "id": "4ss5m2f",
           "title": "Arduino Playing Card Dispenser",
           "subtitle": "Team build · Arduino · C++ · KU School of Engineering",
           "date": "Sep 2024 – Nov 2024",
@@ -189,24 +215,31 @@
     {
       "id": "experience",
       "type": "cards",
-      "layout": "list",
       "title": "Experience",
+      "layout": "list",
+      "body": "",
+      "endpoint": "",
+      "tags": [],
       "items": [
         {
+          "id": "hwqbmfc",
           "title": "Thermoform Engineering Intern",
           "subtitle": "Amcor, Lawrence, KS",
           "date": "May 2025 – Aug 2026",
+          "highlight": "",
           "description": "• Led a safety initiative after 3 near-miss incidents: specified and installed radar sensors on 4 case-packer machines, programmed Rockwell Studio 5000 PLC logic to integrate them with the case-packer controls, and coordinated vendors.\n• Trained operators and maintenance leadership in 3 sessions on sensor operation, troubleshooting and diagnostics.\n• Designed and commissioned an automated cup lid recovery system (7.5 HP centrifugal blower, custom ducting), cutting operator cleanup time 30% in before/after timing. It runs in daily production on Line 6.\n• Designed a remote filter box relocation for 6 edge cooler fans on 2 rotary lines (CNC aluminum mount, filter housing, pressure gauge), cutting filter replacement time 50% with no machine disassembly.\n• Produced CAD models, detailed drawings and a BOM for a 12+ part pusher assembly.\n• Designed and 3D printed production tooling on a Bambu Lab X1C: a cup-stack measurement jig and a conveyor rail extension that prevents lid jams.",
-          "image": "",
+          "images": [],
           "links": [],
           "files": []
         },
         {
+          "id": "4idgb88",
           "title": "Wheels/Tires Apprentice",
           "subtitle": "Jayhawk Motorsport Club, Formula-style race car",
           "date": "Aug 2024 – May 2025",
+          "highlight": "",
           "description": "• Designed and fabricated wheel components under senior team mentorship, laying up carbon fiber (3k, 6k, unidirectional) for 10 wheels.\n• Vacuum-bagged each layup and oven-cured the wheels at high temperature.\n• Organized Patran output data in Excel to support prototype performance review.",
-          "image": "",
+          "images": [],
           "links": [],
           "files": []
         }
@@ -215,10 +248,14 @@
     {
       "id": "more-projects",
       "type": "cards",
-      "layout": "grid",
       "title": "More Projects",
+      "layout": "grid",
+      "body": "",
+      "endpoint": "",
+      "tags": [],
       "items": [
         {
+          "id": "mel2uvn",
           "title": "Remote Filter Box Relocation",
           "subtitle": "Amcor · CNC aluminum mount · filter housing · pressure gauge",
           "date": "2025 – 2026",
@@ -229,6 +266,7 @@
           "files": []
         },
         {
+          "id": "x36zrtv",
           "title": "3D-Printed Production Tooling",
           "subtitle": "Amcor · Bambu Lab X1C",
           "date": "2025 – 2026",
@@ -239,6 +277,7 @@
           "files": []
         },
         {
+          "id": "kwl93cc",
           "title": "Hair Dryer Reverse Engineering",
           "subtitle": "Team of 4 · SolidWorks · 3D printing · airflow testing",
           "date": "Jan 2025 – Mar 2025",
@@ -254,6 +293,7 @@
           "files": []
         },
         {
+          "id": "rg0t2n4",
           "title": "Carbon Fiber Wheels",
           "subtitle": "Jayhawk Motorsport Club · composite layup",
           "date": "Aug 2024 – May 2025",
@@ -268,10 +308,14 @@
     {
       "id": "education",
       "type": "cards",
-      "layout": "list",
       "title": "Education",
+      "layout": "list",
+      "body": "",
+      "endpoint": "",
+      "tags": [],
       "items": [
         {
+          "id": "lb2tgxx",
           "title": "B.S. Mechanical Engineering",
           "subtitle": "University of Kansas, Lawrence, KS",
           "date": "Expected May 2028",
@@ -282,6 +326,7 @@
           "files": []
         },
         {
+          "id": "mlg2fh0",
           "title": "High School Diploma",
           "subtitle": "Blue Valley Northwest High School, Overland Park, KS",
           "date": "Graduated May 2024",
@@ -296,51 +341,64 @@
     {
       "id": "skills",
       "type": "cards",
-      "layout": "grid",
       "title": "Skills",
+      "layout": "grid",
+      "body": "",
+      "endpoint": "",
+      "tags": [],
       "items": [
         {
+          "id": "zioejvg",
           "title": "CAD & Simulation",
           "subtitle": "",
           "date": "",
+          "highlight": "",
           "description": "SolidWorks (parts, assemblies, drawings), Adams View, technical drawings, BOMs, TinkerCAD",
-          "image": "",
+          "images": [],
           "links": [],
           "files": []
         },
         {
+          "id": "aym650c",
           "title": "Controls & Programming",
           "subtitle": "",
           "date": "",
+          "highlight": "",
           "description": "Rockwell Studio 5000 (PLC), SafeRS Designer, Arduino, C++, MATLAB, Python, Mission Planner, ROS 2 (learning)",
-          "image": "",
+          "images": [],
           "links": [],
           "files": []
         },
         {
+          "id": "7zwz0hz",
           "title": "Manufacturing",
           "subtitle": "",
           "date": "",
+          "highlight": "",
           "description": "Manual mill, CNC machining, composite layups, 3D printing (Bambu Lab, OrcaSlicer), JDE, Excel",
-          "image": "",
+          "images": [],
           "links": [],
           "files": []
         },
         {
+          "id": "ds04kdv",
           "title": "Materials Testing",
           "subtitle": "",
           "date": "",
+          "highlight": "",
           "description": "Tensile testing, 3-point and 4-point bend testing with strain gauges",
-          "image": "",
+          "images": [],
           "links": [],
           "files": []
         },
         {
+          "id": "v62davi",
           "title": "Standards & Practices",
           "subtitle": "",
           "date": "",
+          "highlight": "",
           "description": "NEC, OSHA 29 CFR 1910.212, SOP development, 5S",
-          "image": "",
+          "images": [],
           "links": [],
           "files": []
         }
@@ -349,51 +407,64 @@
     {
       "id": "certifications",
       "type": "cards",
-      "layout": "list",
       "title": "Certifications",
+      "layout": "list",
+      "body": "",
+      "endpoint": "",
+      "tags": [],
       "items": [
         {
+          "id": "9j3tt17",
           "title": "Certified SOLIDWORKS Associate (CSWA)",
           "subtitle": "Dassault Systèmes",
           "date": "In progress",
+          "highlight": "",
           "description": "",
-          "image": "",
+          "images": [],
           "links": [],
           "files": []
         },
         {
+          "id": "4ru8ml5",
           "title": "MATLAB Onramp and Simulink Onramp",
           "subtitle": "MathWorks",
           "date": "In progress",
+          "highlight": "",
           "description": "",
-          "image": "",
+          "images": [],
           "links": [],
           "files": []
         },
         {
+          "id": "9bjjvr9",
           "title": "Python Essentials 1",
           "subtitle": "Cisco Networking Academy",
           "date": "In progress",
+          "highlight": "",
           "description": "",
-          "image": "",
+          "images": [],
           "links": [],
           "files": []
         },
         {
+          "id": "cdo9jes",
           "title": "IBM Generative AI Engineering Professional Certificate",
           "subtitle": "IBM, via Coursera",
           "date": "In progress",
+          "highlight": "",
           "description": "",
-          "image": "",
+          "images": [],
           "links": [],
           "files": []
         },
         {
+          "id": "85cjfkm",
           "title": "Claude Certified Architect: Foundations",
           "subtitle": "Anthropic",
           "date": "In progress",
+          "highlight": "",
           "description": "",
-          "image": "",
+          "images": [],
           "links": [],
           "files": []
         }
@@ -403,6 +474,9 @@
       "id": "coursework",
       "type": "tags",
       "title": "Relevant Coursework",
+      "layout": "list",
+      "body": "",
+      "endpoint": "",
       "tags": [
         "Thermodynamics",
         "Fluid Mechanics",
@@ -419,47 +493,59 @@
         "Calculus III",
         "Statistics",
         "Physics I & II"
-      ]
+      ],
+      "items": []
     },
     {
       "id": "involvement",
       "type": "cards",
-      "layout": "list",
       "title": "Leadership & Activities",
+      "layout": "list",
+      "body": "",
+      "endpoint": "",
+      "tags": [],
       "items": [
         {
+          "id": "e9r1b3a",
           "title": "Engineering Fundamentals Grader",
           "subtitle": "ME 101, KU School of Engineering",
           "date": "",
+          "highlight": "",
           "description": "",
-          "image": "",
+          "images": [],
           "links": [],
           "files": []
         },
         {
+          "id": "utxvk0l",
           "title": "Member",
           "subtitle": "American Society of Mechanical Engineers (ASME), KU",
           "date": "",
+          "highlight": "",
           "description": "",
-          "image": "",
+          "images": [],
           "links": [],
           "files": []
         },
         {
+          "id": "qpdjzzr",
           "title": "Member",
           "subtitle": "Engineers Without Borders, KU",
           "date": "",
+          "highlight": "",
           "description": "",
-          "image": "",
+          "images": [],
           "links": [],
           "files": []
         },
         {
+          "id": "a9losfl",
           "title": "Mentee",
           "subtitle": "Jayhawk Motorsport Club Mentorship Program",
           "date": "",
+          "highlight": "",
           "description": "",
-          "image": "",
+          "images": [],
           "links": [],
           "files": []
         }
@@ -468,14 +554,20 @@
     {
       "id": "recommendations",
       "type": "cards",
-      "layout": "grid",
       "title": "Recommendations",
+      "layout": "grid",
+      "body": "",
+      "endpoint": "",
+      "tags": [],
       "items": []
     },
     {
       "id": "beyond",
       "type": "tags",
       "title": "Beyond Engineering",
+      "layout": "list",
+      "body": "",
+      "endpoint": "",
       "tags": [
         "Varsity wrestling (Blue Valley Northwest)",
         "Strength training",
@@ -483,14 +575,18 @@
         "Golf",
         "Hiking",
         "Crochet"
-      ]
+      ],
+      "items": []
     },
     {
       "id": "contact",
       "type": "contact",
       "title": "Contact",
+      "layout": "list",
+      "body": "Recruiting for robotics, automation or mechanical design? Working on research at KU? I'd love to hear from you. Email is the fastest way to reach me.",
       "endpoint": "",
-      "body": "Recruiting for robotics, automation or mechanical design? Working on research at KU? I'd love to hear from you. Email is the fastest way to reach me."
+      "tags": [],
+      "items": []
     }
   ]
 }
