@@ -32,7 +32,7 @@
       "type": "text",
       "title": "About Me",
       "layout": "list",
-      "body": "Hi, I'm Anirudh Aatipamula, and I'm glad you're here! I'm a mechanical engineering junior at the University of Kansas who loves building things that move, light up, and run on their own.\nI'm expected to graduate in May 2028. For over a year, I was the thermoform engineering intern at Amcor, where I took on all kinds of projects. My favorite was an automated cup lid recovery system (I called it the cup lid sucker) that cut operator cleanup time by 30% and runs in daily production.\nI've always liked working with electronics, and at Amcor I got hands-on with a lot of electrical components, from radar safety sensors to PLCs. Robotics is where my mechanical engineering background and my love for electronics come together. With AI moving so fast, I'm also learning software like Python, C++, and ROS 2 so I can program, automate, and fine-tune my own robots.\nNext up, I'm joining Kalmar Ottawa as a Mechanical intern for Summer 2027, but I'm always open to new opportunities. I plan to earn a research-based master's in robotics, so my next goal is to join an undergraduate research team and help push real projects forward.\nOutside of engineering, I love staying active. Going to the gym, running, and hiking are my favorite ways to break a sweat. When I slow down, you'll find me on the golf course or crocheting something fun.",
+      "body": "Hi, I'm Anirudh Aatipamula, and I'm glad you're here! I'm a mechanical engineering junior at the University of Kansas who loves building things that move, light up, and run on their own.\n\nI'm expected to graduate in May 2028. For over a year, I was the thermoform engineering intern at Amcor, where I took on all kinds of projects. My favorite was an automated cup lid recovery system (I called it the cup lid sucker) that cut operator cleanup time by 30% and runs in daily production.\n\nI've always liked working with electronics, and at Amcor I got hands-on with a lot of electrical components, from radar safety sensors to PLCs. Robotics is where my mechanical engineering background and my love for electronics come together. With AI moving so fast, I'm also learning software like Python, C++, and ROS 2 so I can program, automate, and fine-tune my own robots.\n\nNext up, I'm joining Kalmar Ottawa as a Mechanical intern for Summer 2027, but I'm always open to new opportunities. I plan to earn a research-based master's in robotics, so my next goal is to join an undergraduate research team and help push real projects forward.\n\nOutside of engineering, I love staying active. Going to the gym, running, and hiking are my favorite ways to break a sweat. When I slow down, you'll find me on the golf course or crocheting something fun.",
       "endpoint": "",
       "tags": [],
       "items": []
@@ -49,10 +49,10 @@
         {
           "id": "8kuzm6v",
           "title": "Building",
-          "subtitle": "ROS2 Robot Arm with Alexa Voice Control",
+          "subtitle": "Robot Arm with Alexa Voice Control",
           "date": "",
           "highlight": "",
-          "description": "Tuning takeoff stability on my Pixhawk delivery drone.",
+          "description": "Simulating a robot arm in Gazebo with ROS 2",
           "images": [],
           "links": [],
           "files": []
@@ -71,10 +71,10 @@
         {
           "id": "rh223oc",
           "title": "Looking for",
-          "subtitle": "Summer 2027 · KU research",
+          "subtitle": "Robotics research · KU and beyond",
           "date": "",
           "highlight": "",
-          "description": "Summer 2027 internships in robotics, automation or mechanical design, and undergraduate research at KU.",
+          "description": "Undergraduate robotics research at KU during the school year and summer research programs (REUs) at other universities for 2028. Long-term: a research-based master's in robotics.",
           "images": [],
           "links": [],
           "files": []
@@ -136,7 +136,7 @@
         },
         {
           "id": "ugfg8zp",
-          "title": "3.71",
+          "title": "3.75",
           "subtitle": "GPA in mechanical engineering at KU",
           "date": "",
           "highlight": "",
@@ -174,11 +174,20 @@
           "date": "May 2025 – Present",
           "highlight": "Built on a $400 budget",
           "description": "Outcome: A drone I built from frame to flight controller on a $400 budget.\nWhat I did: Assembled the frame, wired the motors, ESCs, battery and Pixhawk, configured the flight controller in Mission Planner, and integrated a PS4 controller as the joystick. I also wrote the BOM, tracked costs and set the timeline.\nWhat went wrong: The Pixhawk first wouldn't connect, then wouldn't arm. I fixed the connection with new drivers and cables, and fixed arming by recalibrating the joystick axes and tuning deadzones.\nNext: Getting it to balance on takeoff.",
-          "images": [],
+          "images": [
+            {
+              "url": "assets/images/my7vtx8s-drone-img.jpg",
+              "caption": ""
+            }
+          ],
           "links": [
             {
               "label": "Build documentation",
               "url": "https://docs.google.com/document/d/1jXXiNsPvcKCh0IQ-32fBS_igg_Yfi57MtOT7Yq_fZOI/edit?usp=sharing"
+            },
+            {
+              "label": "Takeoff Test 1 Video",
+              "url": "https://drive.google.com/file/d/1_m_uSjU2RA0E_oAggkxJrtsaNg6YaUyk/view?usp=drive_link"
             }
           ],
           "files": []
@@ -201,11 +210,20 @@
           "date": "Sep 2024 – Nov 2024",
           "highlight": "52 cards in 15 s",
           "description": "Outcome: Deals a full 52-card deck in 15 seconds.\nContext: Built to 4-H robotics competition rules from an Arduino kit, cardboard and household materials.\nDocumentation: Published a full step-by-step build guide on Instructables.",
-          "images": [],
+          "images": [
+            {
+              "url": "assets/images/my7vzfej-card-disp.heic",
+              "caption": ""
+            }
+          ],
           "links": [
             {
               "label": "Instructables build guide",
               "url": ""
+            },
+            {
+              "label": "Build Guide",
+              "url": "https://www.instructables.com/Game-Night-Card-Dispenser/"
             }
           ],
           "files": []
@@ -255,17 +273,6 @@
       "tags": [],
       "items": [
         {
-          "id": "mel2uvn",
-          "title": "Remote Filter Box Relocation",
-          "subtitle": "Amcor · CNC aluminum mount · filter housing · pressure gauge",
-          "date": "2025 – 2026",
-          "highlight": "−50% filter change time",
-          "description": "Outcome: Filters for 6 edge cooler fans on 2 rotary lines can now be changed without taking the machine apart, cutting replacement time 50% in before/after timing.\nWhat I did: Designed the remote filter box, including a CNC-machined aluminum mount, filter housing and pressure gauge.",
-          "images": [],
-          "links": [],
-          "files": []
-        },
-        {
           "id": "x36zrtv",
           "title": "3D-Printed Production Tooling",
           "subtitle": "Amcor · Bambu Lab X1C",
@@ -283,24 +290,18 @@
           "date": "Jan 2025 – Mar 2025",
           "highlight": "+10% airflow deflection",
           "description": "Outcome: A 3D-printed airflow attachment that increased paper deflection angle 10% versus the stock nozzle.\nWhat we did: Took apart a Revlon hair dryer, documented each significant part's dimensions, material and function, and rebuilt it as a full SolidWorks assembly with part drawings and material specs.",
-          "images": [],
+          "images": [
+            {
+              "url": "assets/images/my7w1qi8-hair-dryer-attachment.jpg",
+              "caption": ""
+            }
+          ],
           "links": [
             {
               "label": "Team documentation and drawings",
               "url": "https://drive.google.com/drive/folders/14cnxT2UOyGfdBtiOPTsbt0BsFwQrN7Ds?usp=sharing"
             }
           ],
-          "files": []
-        },
-        {
-          "id": "rg0t2n4",
-          "title": "Carbon Fiber Wheels",
-          "subtitle": "Jayhawk Motorsport Club · composite layup",
-          "date": "Aug 2024 – May 2025",
-          "highlight": "10 wheels",
-          "description": "Outcome: Laid up carbon fiber (3k, 6k and unidirectional) for 10 wheels on a Formula-style race car.\nWhat I did: Vacuum-bagged and oven-cured each layup under senior team mentorship.",
-          "images": [],
-          "links": [],
           "files": []
         }
       ]
@@ -320,7 +321,7 @@
           "subtitle": "University of Kansas, Lawrence, KS",
           "date": "Expected May 2028",
           "highlight": "",
-          "description": "GPA: 3.71 / 4.0\nHonors: Honor Roll, Spring 2026",
+          "description": "GPA: 3.71 / 4.0\nHonors: Honor Roll, Spring 2026\nActivities and societies: Jayhawk Motorsport, Wrestling Club, Rock climbing Club, American Society of Mechanical Engineers (ASME), and Engineering Without Borders (EWB)",
           "images": [],
           "links": [],
           "files": []
@@ -489,10 +490,7 @@
         "Numerical Analysis",
         "Digital Computational Methods",
         "Computer Graphics",
-        "Differential Equations",
-        "Calculus III",
-        "Statistics",
-        "Physics I & II"
+        "Statistics"
       ],
       "items": []
     },
@@ -574,7 +572,11 @@
         "Running",
         "Golf",
         "Hiking",
-        "Crochet"
+        "Crochet",
+        "Paddle Boarding",
+        "Ukulele (Learning)",
+        "Origami",
+        "Traveling"
       ],
       "items": []
     },
