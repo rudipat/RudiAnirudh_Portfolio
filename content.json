@@ -6,7 +6,7 @@
     "status": "Incoming Kalmar Ottawa intern (Summer 2027) · Open to robotics research at KU and beyond",
     "name": "Anirudh Aatipamula",
     "title": "Mechanical Engineering Student · Robotics & Automation",
-    "tagline": "Mechanical engineering junior at the University of Kansas. I design, build, and automate machines, from PLC-integrated safety systems on a production line to a Pixhawk delivery drone. My goal in the future is to pursue a research-based master's degree in robotics.",
+    "tagline": "Mechanical engineering junior at the University of Kansas. I design, build, and automate machines, from PLC-integrated safety systems on a production line to a ROS 2 robot arm with Alexa voice control. My goal is a research-based master's degree in robotics.",
     "location": "Overland Park, KS",
     "email": "rudianirudh@gmail.com",
     "phone": "(913) 808-9493",
@@ -32,7 +32,7 @@
       "type": "text",
       "title": "About Me",
       "layout": "list",
-      "body": "Hi, I'm Anirudh Aatipamula, and I'm glad you're here! I'm a mechanical engineering junior at the University of Kansas who loves building things that move, light up, and run on their own.\n\nI'm expected to graduate in May 2028. For over a year, I was the thermoform engineering intern at Amcor, where I took on all kinds of projects. My favorite was an automated cup lid recovery system (I called it the cup lid sucker) that cut operator cleanup time by 30% and runs in daily production.\n\nI've always liked working with electronics, and at Amcor I got hands-on with a lot of electrical components, from radar safety sensors to PLCs. Robotics is where my mechanical engineering background and my love for electronics come together. With AI moving so fast, I'm also learning software like Python, C++, and ROS 2 so I can program, automate, and fine-tune my own robots.\n\nNext up, I'm joining Kalmar Ottawa as a Mechanical intern for Summer 2027, but I'm always open to new opportunities. I plan to earn a research-based master's in robotics, so my next goal is to join an undergraduate research team and help push real projects forward.\n\nOutside of engineering, I love staying active. Going to the gym, running, and hiking are my favorite ways to break a sweat. When I slow down, you'll find me on the golf course or crocheting something fun.",
+      "body": "Hi, I'm Anirudh Aatipamula, and I'm glad you're here! I'm a mechanical engineering junior at the University of Kansas who loves building things that move, light up, and run on their own.\n\nI'm expected to graduate in May 2028. For over a year, I was the thermoform engineering intern at Amcor, where I took on all kinds of projects. My favorite was an automated cup lid recovery system (I called it the cup lid sucker) that cut operator cleanup time by 30% and runs in daily production.\n\nI've always liked working with electronics, and at Amcor I got hands-on with a lot of electrical components, from radar safety sensors to PLCs. Robotics is where my mechanical engineering background and my love for electronics come together. With AI moving so fast, I'm also learning software like Python, C++, and ROS 2 so I can program, automate, and fine-tune my own robots.\n\nNext up, I'm joining Kalmar Ottawa as a mechanical engineering intern for Summer 2027, but I'm always open to new opportunities in robotics. I plan to earn a research-based master's in robotics, so my next goal is to join an undergraduate research team and help push real projects forward.\n\nOutside of engineering, I love staying active. Going to the gym, running, and hiking are my favorite ways to break a sweat. When I slow down, you'll find me on the golf course or crocheting something fun.",
       "endpoint": "",
       "tags": [],
       "items": []
@@ -52,7 +52,7 @@
           "subtitle": "Robot Arm with Alexa Voice Control",
           "date": "",
           "highlight": "",
-          "description": "Simulating a robot arm in Gazebo with ROS 2",
+          "description": "Simulating a robot arm in Gazebo with ROS 2, working toward Alexa voice control.",
           "images": [],
           "links": [],
           "files": []
@@ -136,7 +136,7 @@
         },
         {
           "id": "ugfg8zp",
-          "title": "3.75",
+          "title": "3.71",
           "subtitle": "GPA in mechanical engineering at KU",
           "date": "",
           "highlight": "",
@@ -168,12 +168,28 @@
           "files": []
         },
         {
+          "id": "robot-arm",
+          "title": "ROS 2 Robot Arm with Alexa Voice Control",
+          "subtitle": "Course project · ROS 2 · Python & C++ · RViz · Gazebo · MoveIt 2",
+          "date": "Dec 2026 – Present",
+          "highlight": "In progress",
+          "description": "Goal: A simulated robot arm I can command by voice through Alexa.\nContext: Following Antonio Brandi's Robotics and ROS 2: Manipulators course on Udemy. The arm design comes from the course, and I'm writing and running the ROS 2 software myself as I work through it.\nSo far: The arm model loads and displays in RViz, and I'm simulating it in Gazebo.\nNext: Motion planning with MoveIt 2, hardware control with ros2_control, and voice commands through Alexa.",
+          "images": [
+            {
+              "url": "assets/images/robot-arm-rviz.jpg",
+              "caption": "Arm model loaded in RViz"
+            }
+          ],
+          "links": [],
+          "files": []
+        },
+        {
           "id": "4k4o8dw",
           "title": "Delivery Drone",
           "subtitle": "Personal project · Pixhawk 2.4.8 · Mission Planner · PS4 controller",
-          "date": "May 2025 – Present",
+          "date": "May 2025 – Dec 2026",
           "highlight": "Built on a $400 budget",
-          "description": "Outcome: A drone I built from frame to flight controller on a $400 budget.\nWhat I did: Assembled the frame, wired the motors, ESCs, battery and Pixhawk, configured the flight controller in Mission Planner, and integrated a PS4 controller as the joystick. I also wrote the BOM, tracked costs and set the timeline.\nWhat went wrong: The Pixhawk first wouldn't connect, then wouldn't arm. I fixed the connection with new drivers and cables, and fixed arming by recalibrating the joystick axes and tuning deadzones.\nNext: Getting it to balance on takeoff.",
+          "description": "Outcome: A drone I built from frame to flight controller on a $400 budget.\nWhat I did: Assembled the frame, wired the motors, ESCs, battery and Pixhawk, configured the flight controller in Mission Planner, and integrated a PS4 controller as the joystick. I also wrote the BOM, tracked costs and set the timeline.\nWhat went wrong: The Pixhawk first wouldn't connect, then wouldn't arm. I fixed the connection with new drivers and cables, and fixed arming by recalibrating the joystick axes and tuning deadzones.\nStatus: Paused after first takeoff tests.",
           "images": [
             {
               "url": "assets/images/my7vtx8s-drone-img.jpg",
@@ -193,17 +209,6 @@
           "files": []
         },
         {
-          "id": "n1s747p",
-          "title": "Automated Cup Lid Recovery System",
-          "subtitle": "Amcor · 7.5 HP centrifugal blower · custom ducting",
-          "date": "2025 – 2026",
-          "highlight": "−30% cleanup time",
-          "description": "Outcome: Cut operator cleanup time 30% in before/after timing. The system runs in daily production on Line 6.\nWhat I did: Designed and commissioned a blower-driven system that recovers stray cup lids automatically, built around a 7.5 HP centrifugal blower and custom ducting.",
-          "images": [],
-          "links": [],
-          "files": []
-        },
-        {
           "id": "4ss5m2f",
           "title": "Arduino Playing Card Dispenser",
           "subtitle": "Team build · Arduino · C++ · KU School of Engineering",
@@ -212,15 +217,11 @@
           "description": "Outcome: Deals a full 52-card deck in 15 seconds.\nContext: Built to 4-H robotics competition rules from an Arduino kit, cardboard and household materials.\nDocumentation: Published a full step-by-step build guide on Instructables.",
           "images": [
             {
-              "url": "assets/images/my7vzfej-card-disp.heic",
-              "caption": ""
+              "url": "assets/images/my7vzfej-card-disp.jpg",
+              "caption": "Finished dispenser"
             }
           ],
           "links": [
-            {
-              "label": "Instructables build guide",
-              "url": ""
-            },
             {
               "label": "Build Guide",
               "url": "https://www.instructables.com/Game-Night-Card-Dispenser/"
@@ -273,6 +274,17 @@
       "tags": [],
       "items": [
         {
+          "id": "n1s747p",
+          "title": "Automated Cup Lid Recovery System",
+          "subtitle": "Amcor · 7.5 HP centrifugal blower · custom ducting",
+          "date": "2025 – 2026",
+          "highlight": "−30% cleanup time",
+          "description": "Outcome: Cut operator cleanup time 30% in before/after timing. The system runs in daily production on Line 6.\nWhat I did: Designed and commissioned a blower-driven system that recovers stray cup lids automatically, built around a 7.5 HP centrifugal blower and custom ducting.",
+          "images": [],
+          "links": [],
+          "files": []
+        },
+        {
           "id": "x36zrtv",
           "title": "3D-Printed Production Tooling",
           "subtitle": "Amcor · Bambu Lab X1C",
@@ -321,7 +333,7 @@
           "subtitle": "University of Kansas, Lawrence, KS",
           "date": "Expected May 2028",
           "highlight": "",
-          "description": "GPA: 3.71 / 4.0\nHonors: Honor Roll, Spring 2026\nActivities and societies: Jayhawk Motorsport, Wrestling Club, Rock climbing Club, American Society of Mechanical Engineers (ASME), and Engineering Without Borders (EWB)",
+          "description": "GPA: 3.71 / 4.0\nHonors: Honor Roll, Spring 2026",
           "images": [],
           "links": [],
           "files": []
@@ -546,6 +558,28 @@
           "images": [],
           "links": [],
           "files": []
+        },
+        {
+          "id": "MemberWrestling Club, KU",
+          "title": "Member",
+          "subtitle": "Wrestling Club, KU",
+          "date": "",
+          "highlight": "",
+          "description": "",
+          "images": [],
+          "links": [],
+          "files": []
+        },
+        {
+          "id": "MemberRock Climbing Club, KU",
+          "title": "Member",
+          "subtitle": "Rock Climbing Club, KU",
+          "date": "",
+          "highlight": "",
+          "description": "",
+          "images": [],
+          "links": [],
+          "files": []
         }
       ]
     },
@@ -569,12 +603,13 @@
       "tags": [
         "Varsity wrestling (Blue Valley Northwest)",
         "Strength training",
+        "Rock climbing",
         "Running",
         "Golf",
         "Hiking",
         "Crochet",
-        "Paddle Boarding",
-        "Ukulele (Learning)",
+        "Paddleboarding",
+        "Ukulele (learning)",
         "Origami",
         "Traveling"
       ],
