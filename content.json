@@ -194,16 +194,16 @@
             {
               "url": "assets/images/my7vtx8s-drone-img.jpg",
               "caption": ""
+            },
+            {
+              "url": "assets/images/drone-takeoff-test-1.mp4",
+              "caption": "Takeoff test 1"
             }
           ],
           "links": [
             {
               "label": "Build documentation",
               "url": "https://docs.google.com/document/d/1jXXiNsPvcKCh0IQ-32fBS_igg_Yfi57MtOT7Yq_fZOI/edit?usp=sharing"
-            },
-            {
-              "label": "Takeoff Test 1 Video",
-              "url": "https://drive.google.com/file/d/1_m_uSjU2RA0E_oAggkxJrtsaNg6YaUyk/view?usp=drive_link"
             }
           ],
           "files": []
